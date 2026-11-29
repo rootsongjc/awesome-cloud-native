@@ -10,6 +10,7 @@ Not every submission is accepted. A project has to clear all three groups below.
 
 Failing any of these means the project cannot be listed:
 
+- **An open source repository.** The link must be the project's public source repository. A product website or documentation site with no repository behind it is not a submission.
 - **Open source license.** The repository must carry an OSI-approved license (Apache-2.0, MIT, BSD, MPL, GPL family, etc.). Source-available licenses such as PolyForm, BSL, or SSPL do **not** qualify, even for "community editions".
 - **Canonical repository.** Link to the public upstream project itself, not a fork, mirror, or a URL that redirects elsewhere.
 - **Not already listed.** One entry per project, in a single category.
@@ -17,7 +18,7 @@ Failing any of these means the project cannot be listed:
 
 ### Maturity thresholds
 
-The list is a catalog of projects people can depend on, not a launch channel. A project that meets the hard requirements but not these is marked *too early* and is welcome back later:
+The list is a catalog of projects people can depend on, not a launch channel. A project that meets the hard requirements but not these is *too early*: the submission is closed, and is welcome back once the project meets them:
 
 - **Adoption:** at least **50 GitHub stars**.
 - **Age:** the repository is at least **90 days** old.
@@ -42,11 +43,27 @@ Every *Suggest a project* issue and every pull request that adds an entry is che
 | --- | --- |
 | `review/eligible` | Passes the automated checks; waiting for a maintainer's decision. |
 | `review/needs-changes` | Fixable problems (link, name, description). Fix them and comment `/review`. |
-| `review/too-early` | Below the maturity thresholds. Resubmit when the project meets them. |
-| `review/not-eligible` | Fails a hard requirement. |
+| `review/rejected` | Clearly cannot be listed (see below). The issue or pull request is closed automatically. |
+| `review/too-early` | Below the maturity thresholds, but left open for a maintainer. |
+| `review/not-eligible` | Fails a hard requirement, but left open: a fork, an already listed project, or a case the agent may not close. |
 | `review/needs-maintainer` | Could not be decided automatically, e.g. an unrecognised license. |
+| `review/override` | Set by a maintainer: the agent keeps reviewing but will not close this. |
 
-The agent never merges or closes anything. A maintainer makes the final call and may override any result. Comment `/review` on your issue or pull request to re-run the check.
+#### Submissions that are closed automatically
+
+A submission is closed, with a comment listing each failed criterion and the measured value, when the project fails a check that editing the entry cannot fix:
+
+- the link is a website's home page rather than a source repository, and the submission names no repository;
+- the repository does not exist or is not public;
+- the repository is archived;
+- the license is a known source-available one (BUSL, SSPL, PolyForm, Elastic, CC BY-NC);
+- the project is below a maturity threshold: fewer than 50 stars, repository younger than 90 days, or no push in the last 12 months.
+
+Formatting problems, a wrong category, a fork or an already listed project are never closed automatically; you get a chance to fix them. A missing tagged release on its own is labelled `review/too-early` and left open, because it does not apply to every category. A pull request is closed only if it does nothing but add entries to `README.md` and every entry it adds is rejected. If only some are, you are asked to remove those. Nothing is closed when GitHub cannot be queried, and submissions from maintainers and bots are never closed.
+
+**To appeal or resubmit:** once the project meets the criteria, comment `/review` on the closed issue or pull request. The checks run again and it is reopened automatically if they no longer fail. If you think the result is wrong, or the project deserves a waiver, reply there and a maintainer will look; a maintainer who reopens it overrules the agent.
+
+The agent never merges anything. A maintainer makes the final call and may override any result. Comment `/review` on your issue or pull request to re-run the check.
 
 Not sure? Open an issue using the *Suggest a project* template and ask. That's what it's for.
 

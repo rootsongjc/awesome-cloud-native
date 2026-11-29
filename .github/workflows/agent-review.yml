@@ -2,7 +2,9 @@ name: Agent Review
 
 # Reviews project submissions against the inclusion criteria in CONTRIBUTING.md and
 # reports as the jimmysongio agent account (falls back to github-actions[bot] when the
-# JIMMYSONGIO_GITHUB_TOKEN secret is not set).
+# JIMMYSONGIO_GITHUB_TOKEN secret is not set). Submissions that clearly cannot meet the
+# criteria are closed; that and the labels always use the built-in GITHUB_TOKEN, whose
+# issues/pull-requests write permissions below are all the close needs.
 
 on:
   issues:
@@ -56,4 +58,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           AGENT_TOKEN: ${{ secrets.JIMMYSONGIO_GITHUB_TOKEN }}
           AGENT_REVIEW_MODEL: ${{ vars.AGENT_REVIEW_MODEL }}
+          # A maintainer reopening something the agent closed overrules the agent.
+          EVENT_ACTION: ${{ github.event.action }}
+          EVENT_ACTOR: ${{ github.event.sender.login }}
         run: python3 scripts/review_submission.py --repo "$GITHUB_REPOSITORY" --number "$NUMBER"
