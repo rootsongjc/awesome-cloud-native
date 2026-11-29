@@ -224,9 +224,8 @@ def submissions_from_patch(patch):
 def scan_patch(patch):
     """Return (added entries, whether the patch does nothing but add those entries)."""
     added, removed, only_adds = [], set(), bool(patch)
+    # The API's per-file patch starts at the first hunk, so every +/- line is content.
     for line in (patch or "").splitlines():
-        if line.startswith("+++") or line.startswith("---"):
-            continue
         entry = parse_entry(line[1:]) if line[:1] in "+-" else None
         if not entry:
             if line[:1] in "+-" and line[1:].strip():
@@ -325,6 +324,9 @@ def evaluate(sub, facts, listed, now):
             "GitHub could not be queried for this repository right now, so it was not checked.")
         return findings
     if facts is None:
+        if "https://github.com/" + slug.lower() in listed:
+            add("fail", "Not already listed", "Already listed under *{}*.".format(
+                listed["https://github.com/" + slug.lower()]))
         add("reject", "Repository", "The repository does not exist or is not public.")
         return findings
 

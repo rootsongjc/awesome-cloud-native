@@ -130,8 +130,9 @@ class DecideTest(unittest.TestCase):
 
     def test_formatting_problems_are_not_closed(self):
         self.assertEqual(self.decide([review(sub(name="Acme Widget"), facts())]), ("fix", False))
-        self.assertEqual(self.decide([review(sub(url="https://github.com/istio/istio"),
-                                             facts(full_name="istio/istio"))]), ("fail", False))
+        listed = sub(url="https://github.com/istio/istio")
+        self.assertEqual(self.decide([review(listed, facts(full_name="istio/istio"))]), ("fail", False))
+        self.assertEqual(self.decide([review(listed, None)]), ("fail", False))
 
     def test_maintainers_bots_and_overrides_are_never_closed(self):
         archived = review(repo_facts=facts(archived=True))
@@ -160,7 +161,7 @@ class PatchScopeTest(unittest.TestCase):
     def test_only_pure_additions_may_be_closed(self):
         added = "@@ -1,2 +1,3 @@\n - [a](https://github.com/x/a) - A.\n+- [b](https://github.com/x/b) - B.\n"
         self.assertTrue(rs.scan_patch(added)[1])
-        for extra in ("+Some new prose.\n", "-- [c](https://github.com/x/c) - Gone.\n"):
+        for extra in ("+Some new prose.\n", "+++note\n", "----\n", "-- [c](https://github.com/x/c) - Gone.\n"):
             self.assertFalse(rs.scan_patch(added + extra)[1])
 
     def test_repositories_named_in_text(self):
