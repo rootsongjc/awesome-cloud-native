@@ -166,14 +166,17 @@ class PatchScopeTest(unittest.TestCase):
     def test_repositories_named_in_text(self):
         text = ("See https://github.com/o/r/blob/main/CONTRIBUTING.md, https://github.com/o/r and "
                 "https://nife.io/docs/start, source at https://github.com/acme/widget. "
-                "Mirror: https://gitlab.com/acme/widget/-/tree/main")
+                "Mirror: https://gitlab.com/acme/widget/-/tree/main, https://github.com/acme and "
+                "https://git.example.org/widget.git")
         self.assertEqual(rs.repositories_in(text, "o/r"),
-                         ["https://github.com/acme/widget", "https://gitlab.com/acme/widget"])
+                         ["https://github.com/acme/widget", "https://gitlab.com/acme/widget",
+                          "https://git.example.org/widget.git"])
 
     def test_forges_are_not_websites(self):
         self.assertTrue(rs.is_website("https://nife.io"))
         self.assertTrue(rs.is_website("https://www.example.com/"))
-        for url in ("https://sqlite.org/src", "https://gitlab.com/a/b", "https://git.example.org/repo.git", "https://github.com/a",
+        for url in ("https://sqlite.org/src", "https://forge.example.org/!widget", "https://example.org/:repo",
+                    "https://gitlab.com/a/b", "https://git.example.org/repo.git", "https://github.com/a",
                     "https://forge.example.org/acme/widget", "n/a"):
             self.assertFalse(rs.is_website(url))
 

@@ -16,6 +16,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
@@ -76,7 +77,7 @@ NEVER_CLOSING_CHECKS = {"Release"}
 ICONS = {"reject": "🚫", "fail": "❌", "early": "⏳", "fix": "✏️", "manual": "👀", "pass": "✅"}
 
 GITHUB_REPO_RE = re.compile(r"^https?://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$", re.I)
-URL_RE = re.compile(r"https?://([\w.-]+)(?::\d+)?((?:/[\w.~%+@-]*)*)", re.I)
+URL_RE = re.compile(r"https?://([\w.-]+)(?::\d+)?(/[^\s<>()\[\]\"'?#]*)?", re.I)
 ENTRY_RE = re.compile(r"^- \[([^\]]+)\]\((\S+?)\)(?:\s+-\s+(.*))?$")
 NON_LATIN_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\uff00-\uffef]")
 
@@ -157,8 +158,13 @@ def is_website(url):
     Anything with a path (https://forge.example.org/owner/repo, https://sqlite.org/src)
     may be a self-hosted repository and is left to a maintainer.
     """
-    match = URL_RE.match((url or "").strip())
-    return bool(match) and not is_forge(match.group(1)) and not match.group(2).strip("/")
+    try:
+        parts = urllib.parse.urlsplit((url or "").strip())
+    except ValueError:
+        return False
+    if parts.scheme.lower() not in ("http", "https") or not parts.hostname or is_forge(parts.hostname):
+        return False
+    return not parts.path.strip("/") and not parts.query
 
 
 def repositories_in(text, exclude):
@@ -166,10 +172,13 @@ def repositories_in(text, exclude):
     (this repository, as 'owner/repo')."""
     found = []
     for match in URL_RE.finditer(text or ""):
-        parts = [part for part in match.group(2).rstrip(".,;:)").split("/") if part]
-        if not is_forge(match.group(1)) or len(parts) < 2:
+        host = match.group(1).lower()
+        parts = [part for part in (match.group(2) or "").rstrip(".,;:").split("/") if part]
+        # Public forges name a repository as owner/repo; a self-hosted one may use one segment.
+        hosted = any(host == forge or host.endswith("." + forge) for forge in FORGE_HOSTS)
+        if not is_forge(host) or len(parts) < (2 if hosted else 1):
             continue
-        if match.group(1).lower() == "github.com" and "/".join(parts[:2]).lower() == exclude.lower():
+        if host == "github.com" and "/".join(parts[:2]).lower() == exclude.lower():
             continue
         found.append("https://{}/{}".format(match.group(1), "/".join(parts[:2])))
     return found
