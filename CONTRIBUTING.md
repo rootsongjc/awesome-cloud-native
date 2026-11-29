@@ -53,13 +53,13 @@ Every *Suggest a project* issue and every pull request that adds an entry is che
 
 A submission is closed, with a comment listing each failed criterion and the measured value, when the project fails a check that editing the entry cannot fix:
 
-- the link is a website rather than a source repository, and the submission names no repository;
+- the link is a website (a home page or other top-level page) rather than a source repository, and the submission names no repository;
 - the repository does not exist or is not public;
 - the repository is archived;
 - the license is a known source-available one (BUSL, SSPL, PolyForm, Elastic, CC BY-NC);
-- the project is below a maturity threshold: fewer than 50 stars, repository younger than 90 days, no tagged release (outside *Tutorials & Learning*), or no push in the last 12 months.
+- the project is below a maturity threshold: fewer than 50 stars, repository younger than 90 days, or no push in the last 12 months.
 
-Formatting problems, a wrong category, a fork or an already listed project are never closed automatically; you get a chance to fix them. A pull request is closed only if it does nothing but add entries to `README.md` and every entry it adds is rejected. If only some are, you are asked to remove those. Nothing is closed when GitHub cannot be queried, and submissions from maintainers and bots are never closed.
+Formatting problems, a wrong category, a fork or an already listed project are never closed automatically; you get a chance to fix them. A missing tagged release on its own is labelled `review/too-early` and left open, because it does not apply to every category. A pull request is closed only if it does nothing but add entries to `README.md` and every entry it adds is rejected. If only some are, you are asked to remove those. Nothing is closed when GitHub cannot be queried, and submissions from maintainers and bots are never closed.
 
 **To appeal or resubmit:** once the project meets the criteria, comment `/review` on the closed issue or pull request. The checks run again and it is reopened automatically if they no longer fail. If you think the result is wrong, or the project deserves a waiver, reply there and a maintainer will look; a maintainer who reopens it overrules the agent.
 

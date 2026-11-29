@@ -71,6 +71,8 @@ VERDICTS = {
 SEVERITY = list(VERDICTS)
 # An entry with any finding at these levels cannot be listed, whatever else is edited.
 REJECTING = ("reject", "early")
+# A missing release alone never closes: moving the entry to a category that needs none fixes it.
+NEVER_CLOSING_CHECKS = {"Release"}
 ICONS = {"reject": "🚫", "fail": "❌", "early": "⏳", "fix": "✏️", "manual": "👀", "pass": "✅"}
 
 GITHUB_REPO_RE = re.compile(r"^https?://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$", re.I)
@@ -140,15 +142,22 @@ class FactsUnavailable(Exception):
 
 
 def is_website(url):
-    """True for an http(s) link whose host is not a source code forge."""
-    match = re.match(r"^https?://([^/:?#]+)", (url or "").strip(), re.I)
+    """True for an http(s) link that cannot be a repository: a home page or other
+    top-level page on a host that is not a source code forge.
+
+    Anything deeper (https://forge.example.org/owner/repo) may be a self-hosted
+    repository and is left to a maintainer.
+    """
+    match = re.match(r"^https?://([^/:?#]+)([^?#]*)", (url or "").strip(), re.I)
     if not match:
         return False
     host = match.group(1).lower()
     if any(host == forge or host.endswith("." + forge) for forge in FORGE_HOSTS):
         return False
     # Self-hosted forges: git.example.org, gitlab.example.org, gitea.example.org.
-    return not any(label.startswith("git") for label in host.split("."))
+    if any(label.startswith("git") for label in host.split(".")):
+        return False
+    return len([part for part in match.group(2).split("/") if part]) < 2
 
 
 def repositories_in(text, exclude):
@@ -332,7 +341,8 @@ def evaluate(sub, facts, listed, now):
         "{} days old (minimum {}).".format(age, MIN_AGE_DAYS))
     if sub.get("category") not in NO_RELEASE_CATEGORIES:
         add("pass" if facts["has_release"] else "early", "Release",
-            "Has a tagged release." if facts["has_release"] else "No tagged release yet.")
+            "Has a tagged release." if facts["has_release"]
+            else "No tagged release yet (only *Tutorials & Learning* entries need none).")
     idle = days_since(facts["pushed_at"], now)
     add("pass" if idle <= MAX_IDLE_DAYS else "early", "Recent activity",
         "Last push {} days ago (maximum {}).".format(idle, MAX_IDLE_DAYS))
@@ -345,10 +355,17 @@ def worst(findings):
 
 
 def is_rejected(findings):
-    return any(level in REJECTING for level, _, _ in findings)
+    """True when the entry fails a check that editing it cannot fix.
+
+    A fork or an already listed project is never rejected: its measurements say
+    nothing about the project the entry should have linked.
+    """
+    if any(level == "fail" for level, _, _ in findings):
+        return False
+    return any(level in REJECTING and check not in NEVER_CLOSING_CHECKS for level, check, _ in findings)
 
 
-def close_blockers(issue, is_pr, only_adds):
+def close_blockers(issue, pr_blocker=None):
     """Reasons this item must never be closed automatically, whatever the checks say."""
     blockers = []
     user = issue.get("user") or {}
@@ -358,8 +375,8 @@ def close_blockers(issue, is_pr, only_adds):
         blockers.append("opened by a maintainer")
     if OVERRIDE_LABEL in [label["name"] for label in issue.get("labels", [])]:
         blockers.append("carries the {} label".format(OVERRIDE_LABEL))
-    if is_pr and not only_adds:
-        blockers.append("changes more than the entries it adds to README.md")
+    if pr_blocker:
+        blockers.append(pr_blocker)
     return blockers
 
 
@@ -441,7 +458,8 @@ def render(repo, reviews, is_pr, level, reopened=None):
             "Thank you for the submission. " if level == "reject" else "",
             CRITERIA_URL.format(repo=repo), summary.format(kind=kind)),
     ]
-    rejected = [(sub, f) for sub, findings in reviews for f in findings if f[0] in REJECTING]
+    rejected = [(sub, f) for sub, findings in reviews if is_rejected(findings)
+                for f in findings if f[0] in REJECTING]
     if level == "reject":
         lines += ["", "**Criteria not met:**", ""]
         lines += ["- **{}**, {}: {}".format(safe(sub["name"], 60) or "(unnamed)", check.lower(), detail)
@@ -531,19 +549,22 @@ def add_override_label(repo, number, token):
 
 
 def collect_submissions(repo, number, issue, token):
-    """Return (submissions, is_pr, only_adds) for an issue or pull request.
+    """Return (submissions, is_pr, blocker) for an issue or pull request.
 
-    `only_adds` is True when a pull request does nothing but add the returned entries
-    to README.md, which is the only kind of pull request that may be closed.
+    `blocker` is the reason a pull request may not be closed, or None. Only a pull
+    request that does nothing but add the returned entries to README.md, each under
+    a known category, may be closed.
     """
     if "pull_request" not in issue:
         sub = submission_from_issue(issue.get("body"))
-        return ([sub] if sub else []), False, False
+        return ([sub] if sub else []), False, None
 
     _, files = api("GET", "/repos/{}/pulls/{}/files?per_page=100".format(repo, number), token)
     patch = next((f.get("patch") for f in files if f["filename"] == "README.md"), None)
     subs, only_adds = scan_patch(patch)
-    only_adds = only_adds and len(files) == 1 and len(subs) <= MAX_ENTRIES_PER_PR
+    blocker = None
+    if not only_adds or len(files) != 1 or len(subs) > MAX_ENTRIES_PER_PR:
+        blocker = "changes more than the entries it adds to README.md"
     subs = subs[:MAX_ENTRIES_PER_PR]
     if subs:
         # The category is whichever heading the entry sits under in the PR's README.
@@ -555,7 +576,9 @@ def collect_submissions(repo, number, issue, token):
         categories = parse_readme(readme) if status == 200 and isinstance(readme, str) else {}
         for sub in subs:
             sub["category"] = categories.get(sub["url"].rstrip("/").lower(), "")
-    return subs, True, only_adds
+        if not all(sub["category"] for sub in subs):
+            blocker = blocker or "adds an entry whose category could not be determined"
+    return subs, True, blocker
 
 
 def main():
@@ -578,7 +601,7 @@ def main():
         print("#{} was opened by a bot; nothing to review.".format(args.number))
         return
 
-    subs, is_pr, only_adds = collect_submissions(args.repo, args.number, issue, repo_token)
+    subs, is_pr, pr_blocker = collect_submissions(args.repo, args.number, issue, repo_token)
     if not subs:
         print("#{} does not add a project; nothing to review.".format(args.number))
         return
@@ -618,7 +641,7 @@ def main():
         if not args.dry_run:
             add_override_label(args.repo, args.number, repo_token)
 
-    blockers = close_blockers(issue, is_pr, only_adds)
+    blockers = close_blockers(issue, pr_blocker)
     level, close = decide(reviews, blockers)
     reopen = closed_by_agent and not close
 
@@ -634,8 +657,10 @@ def main():
     reopened = set_state(args.repo, args.number, is_pr, "open", repo_token) if reopen else None
     body = render(args.repo, reviews, is_pr, level, reopened)
     upsert_comment(args.repo, args.number, body, agent_token, repo_token)
-    set_labels(args.repo, args.number, level, current, repo_token,
-               extra=() if is_pr else ("kind/new-item",))
+    if reopened is not False:
+        # After a failed reopen the rejected label stays, so the next run tries again.
+        set_labels(args.repo, args.number, level, current, repo_token,
+                   extra=() if is_pr else ("kind/new-item",))
     if close and not closed and not set_state(args.repo, args.number, is_pr, "closed", repo_token):
         raise RuntimeError("Could not close #{}".format(args.number))
     print("Reviewed #{}: {}{}".format(args.number, VERDICTS[level][0],

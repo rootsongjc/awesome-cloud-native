@@ -113,8 +113,8 @@ def review(submission=None, repo_facts=None):
 
 
 class DecideTest(unittest.TestCase):
-    def decide(self, reviews, item=None, is_pr=True, only_adds=True):
-        return rs.decide(reviews, rs.close_blockers(item or issue(), is_pr, only_adds))
+    def decide(self, reviews, item=None, pr_blocker=None):
+        return rs.decide(reviews, rs.close_blockers(item or issue(), pr_blocker))
 
     def test_rejected_submissions_are_closed(self):
         for rejected in (review(sub(name="Nife", url="https://nife.io")),
@@ -122,7 +122,11 @@ class DecideTest(unittest.TestCase):
                          review(repo_facts=facts(stars=rs.MIN_STARS - 1)),
                          review(repo_facts=None)):
             self.assertEqual(self.decide([rejected]), ("reject", True))
-            self.assertEqual(self.decide([rejected], is_pr=False, only_adds=False), ("reject", True))
+
+    def test_fork_or_missing_release_alone_is_not_closed(self):
+        self.assertEqual(self.decide([review(repo_facts=facts(fork=True, stars=1))]), ("fail", False))
+        self.assertEqual(self.decide([review(repo_facts=facts(has_release=False))]), ("early", False))
+        self.assertEqual(self.decide([review(repo_facts=facts(has_release=False, stars=1))]), ("reject", True))
 
     def test_formatting_problems_are_not_closed(self):
         self.assertEqual(self.decide([review(sub(name="Acme Widget"), facts())]), ("fix", False))
@@ -139,7 +143,7 @@ class DecideTest(unittest.TestCase):
 
     def test_pull_request_with_other_changes_is_not_closed(self):
         archived = review(repo_facts=facts(archived=True))
-        self.assertEqual(self.decide([archived], only_adds=False), ("fail", False))
+        self.assertEqual(self.decide([archived], pr_blocker="touches other files"), ("fail", False))
 
     def test_mixed_pull_request_asks_for_changes(self):
         good, bad = review(repo_facts=facts()), review(sub(name="old"), facts(archived=True))
@@ -166,7 +170,9 @@ class PatchScopeTest(unittest.TestCase):
 
     def test_forges_are_not_websites(self):
         self.assertTrue(rs.is_website("https://nife.io"))
-        for url in ("https://gitlab.com/a/b", "https://git.example.org/a/b", "https://github.com/a", "n/a"):
+        self.assertTrue(rs.is_website("https://www.example.com/product/"))
+        for url in ("https://gitlab.com/a/b", "https://git.example.org/repo.git", "https://github.com/a",
+                    "https://forge.example.org/acme/widget", "n/a"):
             self.assertFalse(rs.is_website(url))
 
 
@@ -203,7 +209,7 @@ class MainFlowTest(unittest.TestCase):
     FORM = ("### Project name\n\nwidget\n\n### Repository URL\n\nhttps://github.com/acme/widget\n\n"
             "### Proposed category\n\nService Mesh\n\n### One-line description\n\nA mesh.\n")
 
-    def run_main(self, item, repo_status=200, repo=None, env=None):
+    def run_main(self, item, repo_status=200, repo=None, env=None, reopen_status=200):
         item = dict({"user": {"login": "someone", "type": "User"}, "author_association": "NONE",
                      "labels": [], "state": "open", "body": self.FORM}, **item)
         repo = dict({"full_name": "acme/widget", "stargazers_count": 500, "archived": False,
@@ -214,6 +220,8 @@ class MainFlowTest(unittest.TestCase):
         def fake_api(method, path, token, body=None, accept=None):
             if method != "GET":
                 writes.append((method, path.split("/o/r/")[-1], body))
+                if body == {"state": "open"}:
+                    return reopen_status, {}
                 return (201 if method == "POST" and path.endswith("/comments") else 200), {}
             if path.endswith("/issues/7"):
                 return 200, item
@@ -256,6 +264,12 @@ class MainFlowTest(unittest.TestCase):
         self.assertEqual(self.labels(by_agent), ["review/eligible"])
         by_maintainer = self.run_main(dict(closed, closed_by={"type": "User"}))
         self.assertEqual(self.state_changes(by_maintainer), [])
+
+    def test_failed_reopen_keeps_the_rejected_label_for_a_retry(self):
+        closed = {"state": "closed", "labels": [{"name": "review/rejected"}], "closed_by": {"type": "Bot"}}
+        writes = self.run_main(closed, reopen_status=503)
+        self.assertEqual(self.labels(writes), [])
+        self.assertIn("maintainer will reopen", writes[-1][2]["body"])
 
     def test_maintainer_reopening_overrides_the_agent(self):
         def rejected():
