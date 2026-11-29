@@ -69,7 +69,7 @@ class EvaluateTest(unittest.TestCase):
     def test_website_link_rejects_unless_a_repository_is_named(self):
         site = sub(name="Nife", url="https://nife.io")
         self.assertEqual(verdict(site, None), "reject")
-        self.assertEqual(verdict(dict(site, other_repos=["nife/nife"]), None), "fix")
+        self.assertEqual(verdict(dict(site, other_repos=["https://github.com/nife/nife"]), None), "fix")
 
     def test_api_failure_goes_to_maintainer(self):
         findings = rs.evaluate(sub(), rs.FactsUnavailable("403"), LISTED, NOW)
@@ -164,14 +164,16 @@ class PatchScopeTest(unittest.TestCase):
             self.assertFalse(rs.scan_patch(added + extra)[1])
 
     def test_repositories_named_in_text(self):
-        text = ("See https://github.com/o/r/blob/main/CONTRIBUTING.md and https://github.com/o/r, "
-                "source at https://github.com/acme/widget.")
-        self.assertEqual(rs.repositories_in(text, "o/r"), ["acme/widget"])
+        text = ("See https://github.com/o/r/blob/main/CONTRIBUTING.md, https://github.com/o/r and "
+                "https://nife.io/docs/start, source at https://github.com/acme/widget. "
+                "Mirror: https://gitlab.com/acme/widget/-/tree/main")
+        self.assertEqual(rs.repositories_in(text, "o/r"),
+                         ["https://github.com/acme/widget", "https://gitlab.com/acme/widget"])
 
     def test_forges_are_not_websites(self):
         self.assertTrue(rs.is_website("https://nife.io"))
-        self.assertTrue(rs.is_website("https://www.example.com/product/"))
-        for url in ("https://gitlab.com/a/b", "https://git.example.org/repo.git", "https://github.com/a",
+        self.assertTrue(rs.is_website("https://www.example.com/"))
+        for url in ("https://sqlite.org/src", "https://gitlab.com/a/b", "https://git.example.org/repo.git", "https://github.com/a",
                     "https://forge.example.org/acme/widget", "n/a"):
             self.assertFalse(rs.is_website(url))
 

@@ -76,7 +76,7 @@ NEVER_CLOSING_CHECKS = {"Release"}
 ICONS = {"reject": "🚫", "fail": "❌", "early": "⏳", "fix": "✏️", "manual": "👀", "pass": "✅"}
 
 GITHUB_REPO_RE = re.compile(r"^https?://github\.com/([\w.-]+)/([\w.-]+?)(?:\.git)?/?$", re.I)
-GITHUB_REPO_IN_TEXT_RE = re.compile(r"https?://github\.com/([\w.-]+/[\w.-]+)(?![\w/-])", re.I)
+URL_RE = re.compile(r"https?://([\w.-]+)(?::\d+)?((?:/[\w.~%+@-]*)*)", re.I)
 ENTRY_RE = re.compile(r"^- \[([^\]]+)\]\((\S+?)\)(?:\s+-\s+(.*))?$")
 NON_LATIN_RE = re.compile(r"[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af\uff00-\uffef]")
 
@@ -141,29 +141,38 @@ class FactsUnavailable(Exception):
     """The GitHub API could not be queried, so nothing is known about the repository."""
 
 
-def is_website(url):
-    """True for an http(s) link that cannot be a repository: a home page or other
-    top-level page on a host that is not a source code forge.
-
-    Anything deeper (https://forge.example.org/owner/repo) may be a self-hosted
-    repository and is left to a maintainer.
-    """
-    match = re.match(r"^https?://([^/:?#]+)([^?#]*)", (url or "").strip(), re.I)
-    if not match:
-        return False
-    host = match.group(1).lower()
+def is_forge(host):
+    """True for a host that serves source repositories."""
+    host = host.lower()
     if any(host == forge or host.endswith("." + forge) for forge in FORGE_HOSTS):
-        return False
+        return True
     # Self-hosted forges: git.example.org, gitlab.example.org, gitea.example.org.
-    if any(label.startswith("git") for label in host.split(".")):
-        return False
-    return len([part for part in match.group(2).split("/") if part]) < 2
+    return any(label.startswith("git") for label in host.split("."))
+
+
+def is_website(url):
+    """True for an http(s) link that cannot be a repository: the bare home page of a
+    host that is not a source code forge.
+
+    Anything with a path (https://forge.example.org/owner/repo, https://sqlite.org/src)
+    may be a self-hosted repository and is left to a maintainer.
+    """
+    match = URL_RE.match((url or "").strip())
+    return bool(match) and not is_forge(match.group(1)) and not match.group(2).strip("/")
 
 
 def repositories_in(text, exclude):
-    """GitHub repository root URLs mentioned in free text, as 'owner/repo' slugs."""
-    slugs = [re.sub(r"\.git$", "", m.group(1).rstrip(".")) for m in GITHUB_REPO_IN_TEXT_RE.finditer(text or "")]
-    return [s for s in slugs if s.lower() != exclude.lower()]
+    """Repository URLs on a source forge mentioned in free text, other than `exclude`
+    (this repository, as 'owner/repo')."""
+    found = []
+    for match in URL_RE.finditer(text or ""):
+        parts = [part for part in match.group(2).rstrip(".,;:)").split("/") if part]
+        if not is_forge(match.group(1)) or len(parts) < 2:
+            continue
+        if match.group(1).lower() == "github.com" and "/".join(parts[:2]).lower() == exclude.lower():
+            continue
+        found.append("https://{}/{}".format(match.group(1), "/".join(parts[:2])))
+    return found
 
 
 def parse_issue_form(body):
@@ -296,8 +305,7 @@ def evaluate(sub, facts, listed, now):
         elif sub.get("other_repos"):
             add("fix", "Repository",
                 "The link is a website, not a source repository. Link to the project's"
-                " repository instead (you mentioned https://github.com/{}).".format(
-                    safe(sub["other_repos"][0], 100)))
+                " repository instead (you mentioned {}).".format(safe(sub["other_repos"][0], 100)))
         else:
             add("reject", "Repository",
                 "The link is a website, not a public open source repository, and the"
@@ -545,7 +553,10 @@ def add_override_label(repo, number, token):
     api("POST", "/repos/{}/labels".format(repo), token,
         {"name": OVERRIDE_LABEL, "color": "0e8a16",
          "description": "Maintainer override: the review agent will not close this"})
-    api("POST", "/repos/{}/issues/{}/labels".format(repo, number), token, {"labels": [OVERRIDE_LABEL]})
+    status, response = api("POST", "/repos/{}/issues/{}/labels".format(repo, number), token,
+                           {"labels": [OVERRIDE_LABEL]})
+    if status != 200:
+        raise RuntimeError("Could not label #{}: {} {}".format(number, status, response))
 
 
 def collect_submissions(repo, number, issue, token):

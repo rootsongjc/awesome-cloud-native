@@ -53,7 +53,7 @@ Every *Suggest a project* issue and every pull request that adds an entry is che
 
 A submission is closed, with a comment listing each failed criterion and the measured value, when the project fails a check that editing the entry cannot fix:
 
-- the link is a website (a home page or other top-level page) rather than a source repository, and the submission names no repository;
+- the link is a website's home page rather than a source repository, and the submission names no repository;
 - the repository does not exist or is not public;
 - the repository is archived;
 - the license is a known source-available one (BUSL, SSPL, PolyForm, Elastic, CC BY-NC);
