@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-26T16:01:09Z",
+  "updated_at": "2026-11-30T08:00:41Z",
   "total": 795,
   "summary": {
-    "active": 557,
-    "archived": 102,
-    "deleted": 1,
-    "inactive": 135
+    "active": 556,
+    "archived": 104,
+    "deleted": 2,
+    "inactive": 133
   },
   "projects": {
     "ASCIT31/Dark-Moon": {
@@ -21,7 +21,7 @@
     "AkihiroSuda/lima": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:52:22Z"
+      "pushed_at": "2026-11-30T01:42:47Z"
     },
     "AliyunContainerService/log-pilot": {
       "status": "archived",
@@ -36,7 +36,7 @@
     "AutoMQ/automq": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T03:05:21Z"
+      "pushed_at": "2026-11-27T03:01:05Z"
     },
     "Azure/iotedge": {
       "status": "active",
@@ -46,12 +46,12 @@
     "Azure/kaito": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T06:07:15Z"
+      "pushed_at": "2026-11-30T06:09:54Z"
     },
     "BerriAI/litellm": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:29:55Z"
+      "pushed_at": "2026-11-30T07:52:05Z"
     },
     "Caiyeon/goldfish": {
       "status": "archived",
@@ -76,7 +76,7 @@
     "Cygnux-Labs/Tracekit": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:41:25Z"
+      "pushed_at": "2026-11-30T07:20:31Z"
     },
     "Dataman-Cloud/crane": {
       "status": "inactive",
@@ -111,7 +111,7 @@
     "FairwindsOps/pluto": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T13:05:03Z"
+      "pushed_at": "2026-11-27T16:42:12Z"
     },
     "GambitResearch/kubeonoff": {
       "status": "inactive",
@@ -121,7 +121,7 @@
     "GoogleCloudPlatform/spark-on-k8s-operator": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T18:33:31Z"
+      "pushed_at": "2026-11-27T23:47:23Z"
     },
     "GoogleContainerTools/container-structure-test": {
       "status": "active",
@@ -196,7 +196,7 @@
     "Kong/kubernetes-ingress-controller": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:39:45Z"
+      "pushed_at": "2026-11-27T14:33:10Z"
     },
     "KubeOperator/KubeOperator": {
       "status": "archived",
@@ -291,22 +291,22 @@
     "PaddlePaddle/Paddle": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T07:16:44Z"
+      "pushed_at": "2026-11-27T11:27:33Z"
     },
     "Peon-sh/Peon": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:14:20Z"
+      "pushed_at": "2026-11-30T05:34:51Z"
     },
     "Praqma/helmsman": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T23:33:58Z"
+      "pushed_at": "2026-11-30T07:49:08Z"
     },
     "Project-HAMi/HAMi": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:08:23Z"
+      "pushed_at": "2026-11-29T20:49:03Z"
     },
     "Qihoo360/wayne": {
       "status": "inactive",
@@ -366,7 +366,7 @@
     "The-DevOps-Daily/devops-daily": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:00:10Z"
+      "pushed_at": "2026-11-30T07:12:51Z"
     },
     "ThreeMammals/Ocelot": {
       "status": "active",
@@ -376,7 +376,7 @@
     "TykTechnologies/tyk": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:42:52Z"
+      "pushed_at": "2026-11-30T07:43:06Z"
     },
     "UKHomeOffice/kd": {
       "status": "archived",
@@ -386,7 +386,7 @@
     "Unleash/unleash": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:05:58Z"
+      "pushed_at": "2026-11-30T07:18:35Z"
     },
     "Viavcious-cloud/vivacious-cli": {
       "status": "active",
@@ -396,7 +396,7 @@
     "VictoriaMetrics/VictoriaMetrics": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:38:27Z"
+      "pushed_at": "2026-11-30T07:53:42Z"
     },
     "WallarooLabs/wallaroo": {
       "status": "active",
@@ -406,7 +406,7 @@
     "WeBankFinTech/EventMesh": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-22T13:57:34Z"
+      "pushed_at": "2026-11-28T03:56:45Z"
     },
     "Wyrcan-io/roadmap": {
       "status": "active",
@@ -456,7 +456,7 @@
     "ahmetb/kubectl-tree": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-09T01:23:58Z"
+      "pushed_at": "2026-11-30T01:23:56Z"
     },
     "airbnb/synapse": {
       "status": "inactive",
@@ -466,12 +466,12 @@
     "akmatori/akmatori": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T15:29:53Z"
+      "pushed_at": "2026-11-29T14:56:57Z"
     },
     "akuity/kargo": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:54:23Z"
+      "pushed_at": "2026-11-30T06:01:02Z"
     },
     "alauda/alb": {
       "status": "active",
@@ -481,7 +481,7 @@
     "alauda/kube-ovn": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:35:01Z"
+      "pushed_at": "2026-11-30T07:29:49Z"
     },
     "alexellis/arkade": {
       "status": "active",
@@ -491,12 +491,12 @@
     "alibaba/PolarDB-for-PostgreSQL": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T00:04:41Z"
+      "pushed_at": "2026-11-30T00:05:02Z"
     },
     "alibaba/higress": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:29:40Z"
+      "pushed_at": "2026-11-30T07:39:49Z"
     },
     "alibaba/kt-connect": {
       "status": "inactive",
@@ -536,12 +536,12 @@
     "anchore/grype": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T19:15:13Z"
+      "pushed_at": "2026-11-27T15:36:47Z"
     },
     "anchore/syft": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T10:22:25Z"
+      "pushed_at": "2026-11-27T13:31:24Z"
     },
     "ansible/ansible": {
       "status": "active",
@@ -551,7 +551,7 @@
     "antrea-io/antrea": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:43:42Z"
+      "pushed_at": "2026-11-30T02:14:44Z"
     },
     "apache-spark-on-k8s/spark": {
       "status": "archived",
@@ -561,17 +561,17 @@
     "apache/apisix": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T06:10:27Z"
+      "pushed_at": "2026-11-30T07:16:13Z"
     },
     "apache/apisix-ingress-controller": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T07:30:26Z"
+      "pushed_at": "2026-11-30T06:44:09Z"
     },
     "apache/couchdb": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:47:40Z"
+      "pushed_at": "2026-11-30T03:41:45Z"
     },
     "apache/flume": {
       "status": "active",
@@ -581,12 +581,12 @@
     "apache/incubator-brpc": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T03:46:20Z"
+      "pushed_at": "2026-11-30T01:25:49Z"
     },
     "apache/kafka": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:49:12Z"
+      "pushed_at": "2026-11-30T04:06:29Z"
     },
     "apache/mesos": {
       "status": "active",
@@ -601,27 +601,27 @@
     "apache/pulsar": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:50:17Z"
+      "pushed_at": "2026-11-30T06:52:14Z"
     },
     "apache/rocketmq": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T02:07:34Z"
+      "pushed_at": "2026-11-27T10:28:23Z"
     },
     "apache/shardingsphere": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:47:37Z"
+      "pushed_at": "2026-11-30T04:27:48Z"
     },
     "apache/skywalking": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:40:55Z"
+      "pushed_at": "2026-11-27T14:02:16Z"
     },
     "apache/thrift": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T01:56:39Z"
+      "pushed_at": "2026-11-30T01:32:34Z"
     },
     "apache/zookeeper": {
       "status": "active",
@@ -631,7 +631,7 @@
     "apecloud/kubeblocks": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:18:32Z"
+      "pushed_at": "2026-11-30T04:52:30Z"
     },
     "apple/batch-processing-gateway": {
       "status": "archived",
@@ -656,7 +656,7 @@
     "aquasecurity/trivy": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:48:42Z"
+      "pushed_at": "2026-11-27T10:32:29Z"
     },
     "aquasecurity/trivy-action": {
       "status": "active",
@@ -666,32 +666,32 @@
     "arangodb/arangodb": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:19:51Z"
+      "pushed_at": "2026-11-30T06:41:46Z"
     },
     "argoproj/argo": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:45:48Z"
+      "pushed_at": "2026-11-29T19:16:09Z"
     },
     "argoproj/argo-cd": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:30:43Z"
+      "pushed_at": "2026-11-30T06:24:59Z"
     },
     "argoproj/argo-rollouts": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T00:46:00Z"
+      "pushed_at": "2026-11-30T00:46:28Z"
     },
     "armosec/kubescape": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:24:05Z"
+      "pushed_at": "2026-11-30T07:50:34Z"
     },
     "artifacthub/hub": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T08:59:09Z"
+      "pushed_at": "2026-11-27T13:39:23Z"
     },
     "arun-gupta/kubernetes-java-sample": {
       "status": "active",
@@ -701,7 +701,7 @@
     "aserto-dev/topaz": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T21:33:30Z"
+      "pushed_at": "2026-11-29T13:08:22Z"
     },
     "astefanutti/kubebox": {
       "status": "inactive",
@@ -711,7 +711,7 @@
     "atlassian/escalator": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-09-11T07:08:02Z"
+      "pushed_at": "2026-11-30T00:42:30Z"
     },
     "att-comdev/armada": {
       "status": "archived",
@@ -726,7 +726,7 @@
     "authzed/spicedb": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T22:45:20Z"
+      "pushed_at": "2026-11-27T13:35:18Z"
     },
     "autoapply/autoapply": {
       "status": "active",
@@ -751,27 +751,27 @@
     "aws/eks-distro": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T22:00:28Z"
+      "pushed_at": "2026-11-27T23:25:29Z"
     },
     "aws/karpenter": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T20:55:44Z"
+      "pushed_at": "2026-11-27T16:17:02Z"
     },
     "awslabs/cdk8s": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:09:17Z"
+      "pushed_at": "2026-11-29T09:23:58Z"
     },
     "azure/draft": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-19T16:10:03Z"
+      "pushed_at": "2026-11-29T23:14:02Z"
     },
     "backstage/backstage": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:56:23Z"
+      "pushed_at": "2026-11-29T19:40:04Z"
     },
     "baetyl/baetyl": {
       "status": "inactive",
@@ -799,14 +799,14 @@
       "pushed_at": "2023-11-24T10:06:23Z"
     },
     "baokhang83/mnemo-jvm-warden": {
-      "status": "active",
+      "status": "deleted",
       "archived": false,
-      "pushed_at": "2026-11-25T13:57:57Z"
+      "pushed_at": null
     },
     "berops/claudie": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:52:03Z"
+      "pushed_at": "2026-11-30T07:26:18Z"
     },
     "bit-cloner/kcg": {
       "status": "inactive",
@@ -851,12 +851,12 @@
     "bridgecrewio/checkov": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T07:40:15Z"
+      "pushed_at": "2026-11-29T15:06:38Z"
     },
     "bunkerity/bunkerweb": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:05:40Z"
+      "pushed_at": "2026-11-30T07:50:33Z"
     },
     "bytecodealliance/wasm-micro-runtime": {
       "status": "active",
@@ -866,7 +866,7 @@
     "caas-team/gokubedownscaler": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T05:20:10Z"
+      "pushed_at": "2026-11-30T04:54:16Z"
     },
     "caddyserver/caddy": {
       "status": "active",
@@ -901,37 +901,37 @@
     "carvel-dev/kapp": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-15T05:07:25Z"
+      "pushed_at": "2026-11-29T19:40:04Z"
     },
     "casdoor/casdoor": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T03:26:21Z"
+      "pushed_at": "2026-11-30T06:01:13Z"
     },
     "ccfos/nightingale": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:14:49Z"
+      "pushed_at": "2026-11-30T06:01:49Z"
     },
     "cedar-policy/cedar": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T20:54:38Z"
+      "pushed_at": "2026-11-27T14:24:30Z"
     },
     "ceph/ceph": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:56:21Z"
+      "pushed_at": "2026-11-29T18:19:57Z"
     },
     "cert-manager/trust-manager": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T22:47:35Z"
+      "pushed_at": "2026-11-29T03:16:34Z"
     },
     "chaos-mesh/chaos-mesh": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T05:36:38Z"
+      "pushed_at": "2026-11-28T10:39:19Z"
     },
     "chaosblade-io/chaosblade": {
       "status": "active",
@@ -956,22 +956,22 @@
     "chubaofs/chubaofs": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:25:45Z"
+      "pushed_at": "2026-11-27T07:50:21Z"
     },
     "cilium/cilium": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:21:11Z"
+      "pushed_at": "2026-11-30T05:28:00Z"
     },
     "cilium/hubble": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T15:31:22Z"
+      "pushed_at": "2026-11-27T09:31:21Z"
     },
     "cilium/tetragon": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:35:54Z"
+      "pushed_at": "2026-11-27T13:19:58Z"
     },
     "cloud-in-a-bottle/cloud-in-a-bottle": {
       "status": "active",
@@ -1001,7 +1001,7 @@
     "cloudnativelabs/kube-router": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-20T21:38:47Z"
+      "pushed_at": "2026-11-28T04:30:33Z"
     },
     "cloudnativelabs/kube-shell": {
       "status": "inactive",
@@ -1016,7 +1016,7 @@
     "cloudtty/cloudtty": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T06:55:15Z"
+      "pushed_at": "2026-11-30T07:12:38Z"
     },
     "cloudwego/kitex": {
       "status": "active",
@@ -1071,7 +1071,7 @@
     "containerd/containerd": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T00:20:52Z"
+      "pushed_at": "2026-11-30T00:47:39Z"
     },
     "containerd/runwasi": {
       "status": "active",
@@ -1091,12 +1091,12 @@
     "containers/crun": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:41:41Z"
+      "pushed_at": "2026-11-29T18:07:52Z"
     },
     "containers/podman": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:46:42Z"
+      "pushed_at": "2026-11-30T02:02:13Z"
     },
     "containers/skopeo": {
       "status": "active",
@@ -1111,7 +1111,7 @@
     "containous/traefik": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:32:07Z"
+      "pushed_at": "2026-11-30T06:38:06Z"
     },
     "controlplaneio/kubesec": {
       "status": "active",
@@ -1121,12 +1121,12 @@
     "corazawaf/coraza": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T01:04:36Z"
+      "pushed_at": "2026-11-30T01:18:52Z"
     },
     "coredns/coredns": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:31:56Z"
+      "pushed_at": "2026-11-27T04:14:46Z"
     },
     "coreos/flannel": {
       "status": "active",
@@ -1156,7 +1156,7 @@
     "cortexproject/cortex": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T13:24:11Z"
+      "pushed_at": "2026-11-30T06:25:48Z"
     },
     "couler-proj/couler": {
       "status": "inactive",
@@ -1166,7 +1166,7 @@
     "cri-o/cri-o": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:38:45Z"
+      "pushed_at": "2026-11-30T00:11:49Z"
     },
     "crosscloudci/cross-cloud": {
       "status": "inactive",
@@ -1176,12 +1176,12 @@
     "crossplane/crossplane": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:22:52Z"
+      "pushed_at": "2026-11-29T02:48:30Z"
     },
     "ctripcorp/apollo": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-21T13:48:03Z"
+      "pushed_at": "2026-11-30T06:26:50Z"
     },
     "cuelang/cue": {
       "status": "archived",
@@ -1201,7 +1201,7 @@
     "dagger/dagger": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:55:13Z"
+      "pushed_at": "2026-11-30T07:28:51Z"
     },
     "danielgtaylor/aglio": {
       "status": "inactive",
@@ -1211,7 +1211,7 @@
     "dapr/dapr": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:15:39Z"
+      "pushed_at": "2026-11-28T13:31:12Z"
     },
     "dapr/quickstarts": {
       "status": "active",
@@ -1231,7 +1231,7 @@
     "datafuselabs/databend": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:55:40Z"
+      "pushed_at": "2026-11-30T07:55:45Z"
     },
     "datastack-net/dockerized": {
       "status": "inactive",
@@ -1261,7 +1261,7 @@
     "deepflowys/deepflow": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:55:00Z"
+      "pushed_at": "2026-11-27T10:19:58Z"
     },
     "deis/deis": {
       "status": "archived",
@@ -1296,7 +1296,7 @@
     "deviantony/docker-elk": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-15T08:03:03Z"
+      "pushed_at": "2026-11-29T00:31:03Z"
     },
     "devopsspiral/KubeLibrary": {
       "status": "active",
@@ -1316,17 +1316,17 @@
     "devtron-labs/devtron": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T11:46:15Z"
+      "pushed_at": "2026-11-30T04:49:27Z"
     },
     "dexidp/dex": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T10:33:50Z"
+      "pushed_at": "2026-11-30T04:03:42Z"
     },
     "docker/buildx": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T01:22:14Z"
+      "pushed_at": "2026-11-27T16:30:44Z"
     },
     "docker/classicswarm": {
       "status": "archived",
@@ -1336,7 +1336,7 @@
     "docker/compose": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:07:38Z"
+      "pushed_at": "2026-11-27T13:09:28Z"
     },
     "docker/docker-bench-security": {
       "status": "active",
@@ -1366,17 +1366,17 @@
     "dragonflyoss/Dragonfly2": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T07:04:02Z"
+      "pushed_at": "2026-11-30T02:29:23Z"
     },
     "drone/drone": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:15:46Z"
+      "pushed_at": "2026-11-30T05:49:25Z"
     },
     "drumandbytes/argocd-gitops-updater-action": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-20T07:46:07Z"
+      "pushed_at": "2026-11-27T20:24:40Z"
     },
     "ducc/egg": {
       "status": "inactive",
@@ -1396,7 +1396,7 @@
     "eclipse/che": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-21T11:50:33Z"
+      "pushed_at": "2026-11-26T18:25:22Z"
     },
     "edersonbrilhante/vilicus": {
       "status": "inactive",
@@ -1406,22 +1406,22 @@
     "eko/monday": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-17T22:49:18Z"
+      "pushed_at": "2026-11-30T04:03:01Z"
     },
     "elastic/beats": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:37:35Z"
+      "pushed_at": "2026-11-30T06:39:19Z"
     },
     "elastic/elasticsearch": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:49:38Z"
+      "pushed_at": "2026-11-30T07:06:52Z"
     },
     "elastic/kibana": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:55:58Z"
+      "pushed_at": "2026-11-30T07:47:55Z"
     },
     "eldadru/ksniff": {
       "status": "inactive",
@@ -1446,17 +1446,17 @@
     "emqx/emqx": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:13:07Z"
+      "pushed_at": "2026-11-27T21:07:13Z"
     },
     "envoyproxy/envoy": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:57:10Z"
+      "pushed_at": "2026-11-30T06:21:11Z"
     },
     "envoyproxy/gateway": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:01:08Z"
+      "pushed_at": "2026-11-29T08:59:20Z"
     },
     "envoyproxy/ratelimit": {
       "status": "active",
@@ -1481,12 +1481,12 @@
     "etcd-io/etcd": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T21:26:41Z"
+      "pushed_at": "2026-11-29T10:13:01Z"
     },
     "external-secrets/external-secrets": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:54:05Z"
+      "pushed_at": "2026-11-27T13:40:27Z"
     },
     "fabric8io/fabric8": {
       "status": "archived",
@@ -1496,12 +1496,12 @@
     "fabric8io/kubernetes-client": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T01:47:43Z"
+      "pushed_at": "2026-11-30T05:32:04Z"
     },
     "facebook/proxygen": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T07:17:17Z"
+      "pushed_at": "2026-11-29T17:35:21Z"
     },
     "facebookarchive/beringei": {
       "status": "archived",
@@ -1516,17 +1516,17 @@
     "facebookincubator/katran": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:07:28Z"
+      "pushed_at": "2026-11-29T17:35:35Z"
     },
     "falcosecurity/falco": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T06:46:58Z"
+      "pushed_at": "2026-11-30T06:49:14Z"
     },
     "fclairamb/solidping": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:54:16Z"
+      "pushed_at": "2026-11-30T07:49:31Z"
     },
     "fermyon/spin": {
       "status": "active",
@@ -1536,7 +1536,7 @@
     "firecracker-microvm/firecracker": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T15:02:40Z"
+      "pushed_at": "2026-11-27T11:35:00Z"
     },
     "firecracker-microvm/firecracker-containerd": {
       "status": "archived",
@@ -1546,7 +1546,7 @@
     "firezone/firezone": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:46:17Z"
+      "pushed_at": "2026-11-30T07:55:12Z"
     },
     "fission/fission": {
       "status": "active",
@@ -1556,17 +1556,17 @@
     "flavio/kuberlr": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T05:40:50Z"
+      "pushed_at": "2026-11-30T00:49:47Z"
     },
     "fluent/fluent-bit": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:48:07Z"
+      "pushed_at": "2026-11-30T07:53:19Z"
     },
     "fluent/fluentd": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T03:34:54Z"
+      "pushed_at": "2026-11-30T07:26:23Z"
     },
     "fluxcd/flux": {
       "status": "archived",
@@ -1596,7 +1596,7 @@
     "gardener/gardener": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:09:39Z"
+      "pushed_at": "2026-11-28T09:19:52Z"
     },
     "gebalamariusz/cloud-audit": {
       "status": "active",
@@ -1611,7 +1611,7 @@
     "getsentry/sentry": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:48:10Z"
+      "pushed_at": "2026-11-30T07:55:02Z"
     },
     "gliderlabs/registrator": {
       "status": "active",
@@ -1636,7 +1636,7 @@
     "goharbor/harbor": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:13:50Z"
+      "pushed_at": "2026-11-27T11:15:10Z"
     },
     "gojektech/kubehandler": {
       "status": "inactive",
@@ -1646,7 +1646,7 @@
     "goodrain/rainbond": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:25:05Z"
+      "pushed_at": "2026-11-27T09:17:05Z"
     },
     "google/cadvisor": {
       "status": "active",
@@ -1656,7 +1656,7 @@
     "google/gvisor": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T07:09:54Z"
+      "pushed_at": "2026-11-29T20:28:17Z"
     },
     "google/jsonnet": {
       "status": "active",
@@ -1676,17 +1676,17 @@
     "googleforgames/agones": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T00:38:10Z"
+      "pushed_at": "2026-11-29T23:46:40Z"
     },
     "grafana/grafana": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:58:20Z"
+      "pushed_at": "2026-11-30T07:52:03Z"
     },
     "grafana/loki": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:46:01Z"
+      "pushed_at": "2026-11-30T07:49:31Z"
     },
     "grafeas/kritis": {
       "status": "active",
@@ -1721,22 +1721,22 @@
     "happyfish100/fastdfs": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T06:51:24Z"
+      "pushed_at": "2026-11-27T03:58:10Z"
     },
     "haproxy/haproxy": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:56:09Z"
+      "pushed_at": "2026-11-27T15:50:58Z"
     },
     "hashicorp/consul": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:55:16Z"
+      "pushed_at": "2026-11-30T07:33:35Z"
     },
     "hashicorp/packer": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T07:04:38Z"
+      "pushed_at": "2026-11-30T00:35:07Z"
     },
     "hashicorp/serf": {
       "status": "active",
@@ -1746,17 +1746,17 @@
     "hashicorp/terraform": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:47:26Z"
+      "pushed_at": "2026-11-27T16:41:33Z"
     },
     "hashicorp/vagrant": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T07:14:55Z"
+      "pushed_at": "2026-11-30T07:19:09Z"
     },
     "hashicorp/vault": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T22:02:24Z"
+      "pushed_at": "2026-11-30T01:08:29Z"
     },
     "hashicorp/waypoint": {
       "status": "archived",
@@ -1776,7 +1776,7 @@
     "hcavarsan/kftray": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T06:33:59Z"
+      "pushed_at": "2026-11-30T06:07:56Z"
     },
     "heketi/heketi": {
       "status": "archived",
@@ -1786,12 +1786,12 @@
     "helm/helm": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:26:44Z"
+      "pushed_at": "2026-11-29T12:10:08Z"
     },
     "heyvaldemar/kubernetes-supply-chain-admission": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:32:10Z"
+      "pushed_at": "2026-11-29T16:29:16Z"
     },
     "hidevopsio/hiboot": {
       "status": "active",
@@ -1826,7 +1826,7 @@
     "hwameistor/hwameistor": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T03:09:02Z"
+      "pushed_at": "2026-11-27T03:51:02Z"
     },
     "hyperhq/hyperd": {
       "status": "archived",
@@ -1866,12 +1866,12 @@
     "influxdata/telegraf": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:02:28Z"
+      "pushed_at": "2026-11-27T17:28:19Z"
     },
     "infrahq/infra": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T21:31:26Z"
+      "pushed_at": "2026-11-28T08:59:18Z"
     },
     "inlets/inlets-operator": {
       "status": "active",
@@ -1881,7 +1881,7 @@
     "inspektor-gadget/inspektor-gadget": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T10:52:23Z"
+      "pushed_at": "2026-11-30T04:17:59Z"
     },
     "iovisor/kubectl-trace": {
       "status": "active",
@@ -1906,12 +1906,12 @@
     "istio/istio": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:11:38Z"
+      "pushed_at": "2026-11-29T21:22:40Z"
     },
     "jaegertracing/jaeger": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:54:33Z"
+      "pushed_at": "2026-11-28T21:21:40Z"
     },
     "jahstreet/spark-on-kubernetes-helm": {
       "status": "inactive",
@@ -1921,7 +1921,7 @@
     "jcmoraisjr/haproxy-ingress": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T12:11:31Z"
+      "pushed_at": "2026-11-28T11:25:12Z"
     },
     "jenkins-x/jx": {
       "status": "active",
@@ -1931,12 +1931,12 @@
     "jenkinsci/jenkins": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T10:28:41Z"
+      "pushed_at": "2026-11-30T00:21:26Z"
     },
     "jetstack/cert-manager": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:16:09Z"
+      "pushed_at": "2026-11-29T15:28:39Z"
     },
     "jetstack/kube-lego": {
       "status": "archived",
@@ -1961,7 +1961,7 @@
     "juicedata/juicefs": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:35:47Z"
+      "pushed_at": "2026-11-30T07:51:01Z"
     },
     "jukylin/istio-ui": {
       "status": "inactive",
@@ -1971,7 +1971,7 @@
     "jumpstarter-dev/jumpstarter": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:53:56Z"
+      "pushed_at": "2026-11-30T07:24:10Z"
     },
     "jupyterhub/binderhub": {
       "status": "active",
@@ -1981,12 +1981,12 @@
     "k0sproject/k0s": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:53:16Z"
+      "pushed_at": "2026-11-30T00:52:11Z"
     },
     "k0sproject/k0smotron": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:10:24Z"
+      "pushed_at": "2026-11-30T07:43:04Z"
     },
     "k3rnL/cagnard": {
       "status": "active",
@@ -1996,7 +1996,7 @@
     "k3s-io/k3s": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T21:55:47Z"
+      "pushed_at": "2026-11-26T18:18:46Z"
     },
     "k8sdb/cli": {
       "status": "inactive",
@@ -2006,12 +2006,12 @@
     "k8sgpt-ai/k8sgpt": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:14:47Z"
+      "pushed_at": "2026-11-30T07:22:59Z"
     },
     "k8snetworkplumbingwg/multus-cni": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T12:14:13Z"
+      "pushed_at": "2026-11-27T16:42:20Z"
     },
     "k8ssandra/k8ssandra": {
       "status": "active",
@@ -2021,17 +2021,17 @@
     "kadet-hub/registry": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:37:56Z"
+      "pushed_at": "2026-11-30T07:43:09Z"
     },
     "kairos-io/kairos": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:11:07Z"
+      "pushed_at": "2026-11-30T02:43:36Z"
     },
     "kamranahmedse/developer-roadmap": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:39:47Z"
+      "pushed_at": "2026-11-27T18:47:20Z"
     },
     "kapicorp/kapitan": {
       "status": "active",
@@ -2041,7 +2041,7 @@
     "karmada-io/karmada": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:33:52Z"
+      "pushed_at": "2026-11-30T01:21:04Z"
     },
     "kcl-lang/kcl": {
       "status": "active",
@@ -2051,7 +2051,7 @@
     "kcp-dev/kcp": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T16:32:53Z"
+      "pushed_at": "2026-11-27T10:20:11Z"
     },
     "kdash-rs/kdash": {
       "status": "active",
@@ -2061,7 +2061,7 @@
     "kedacore/keda": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T22:54:43Z"
+      "pushed_at": "2026-11-30T03:56:29Z"
     },
     "kedgeproject/kedge": {
       "status": "archived",
@@ -2091,7 +2091,7 @@
     "keploy/keploy": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:42:29Z"
+      "pushed_at": "2026-11-30T07:56:17Z"
     },
     "keptn/keptn": {
       "status": "archived",
@@ -2106,12 +2106,12 @@
     "keycloak/keycloak": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:55:38Z"
+      "pushed_at": "2026-11-29T03:06:18Z"
     },
     "kiali/kiali": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:18:44Z"
+      "pushed_at": "2026-11-30T07:53:08Z"
     },
     "klothoplatform/klotho": {
       "status": "active",
@@ -2136,12 +2136,12 @@
     "knative/eventing": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T02:34:02Z"
+      "pushed_at": "2026-11-30T02:41:13Z"
     },
     "knative/serving": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:12:15Z"
+      "pushed_at": "2026-11-30T06:45:11Z"
     },
     "knix-microfunctions/knix": {
       "status": "archived",
@@ -2151,12 +2151,12 @@
     "ko-build/ko": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T01:03:20Z"
+      "pushed_at": "2026-11-30T01:05:42Z"
     },
     "koderover/zadig": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:03:01Z"
+      "pushed_at": "2026-11-30T07:29:06Z"
     },
     "koli/kong-ingress": {
       "status": "archived",
@@ -2171,7 +2171,7 @@
     "kong/gateway-operator": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:48:30Z"
+      "pushed_at": "2026-11-30T07:28:37Z"
     },
     "konveyor/move2kube": {
       "status": "active",
@@ -2211,7 +2211,7 @@
     "kserve/kserve": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T17:05:12Z"
+      "pushed_at": "2026-11-28T00:43:52Z"
     },
     "ksonnet/ksonnet": {
       "status": "archived",
@@ -2266,7 +2266,7 @@
     "kubeedge/kubeedge": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T02:33:21Z"
+      "pushed_at": "2026-11-28T00:58:17Z"
     },
     "kubefirst/kubefirst": {
       "status": "active",
@@ -2306,7 +2306,7 @@
     "kubermatic/kubermatic": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:46:32Z"
+      "pushed_at": "2026-11-26T17:34:33Z"
     },
     "kubernetes-retired/heapster": {
       "status": "archived",
@@ -2321,7 +2321,7 @@
     "kubernetes-sigs/cluster-api": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:02:50Z"
+      "pushed_at": "2026-11-27T14:16:49Z"
     },
     "kubernetes-sigs/cri-tools": {
       "status": "active",
@@ -2341,27 +2341,27 @@
     "kubernetes-sigs/kubebuilder": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T08:18:57Z"
+      "pushed_at": "2026-11-29T08:50:53Z"
     },
     "kubernetes-sigs/kubespray": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:52:49Z"
+      "pushed_at": "2026-11-30T05:57:03Z"
     },
     "kubernetes-sigs/kueue": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:56:59Z"
+      "pushed_at": "2026-11-30T07:18:54Z"
     },
     "kubernetes-sigs/kustomize": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T20:41:34Z"
+      "pushed_at": "2026-11-29T00:43:49Z"
     },
     "kubernetes-sigs/kwok": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:52:49Z"
+      "pushed_at": "2026-11-27T03:16:47Z"
     },
     "kubernetes-sigs/service-catalog": {
       "status": "archived",
@@ -2371,7 +2371,7 @@
     "kubernetes/autoscaler": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:34:49Z"
+      "pushed_at": "2026-11-30T07:52:41Z"
     },
     "kubernetes/client-go": {
       "status": "active",
@@ -2396,12 +2396,12 @@
     "kubernetes/kops": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:58:48Z"
+      "pushed_at": "2026-11-30T06:48:56Z"
     },
     "kubernetes/kube-state-metrics": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T09:26:24Z"
+      "pushed_at": "2026-11-28T20:46:50Z"
     },
     "kubernetes/kubeadm": {
       "status": "active",
@@ -2411,17 +2411,17 @@
     "kubernetes/kubernetes": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:30:53Z"
+      "pushed_at": "2026-11-27T07:00:48Z"
     },
     "kubernetes/minikube": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:00:48Z"
+      "pushed_at": "2026-11-29T20:38:53Z"
     },
     "kubernetes/test-infra": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T05:20:48Z"
+      "pushed_at": "2026-11-29T16:14:53Z"
     },
     "kubeshark/kubeshark": {
       "status": "active",
@@ -2431,7 +2431,7 @@
     "kubeshop/testkube": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:50:47Z"
+      "pushed_at": "2026-11-29T14:07:01Z"
     },
     "kubesimplify/ksctl": {
       "status": "archived",
@@ -2446,7 +2446,7 @@
     "kubespade/kubespade": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-08T11:56:08Z"
+      "pushed_at": "2026-11-29T20:59:33Z"
     },
     "kubesphere/kubesphere": {
       "status": "active",
@@ -2456,7 +2456,7 @@
     "kubestellar/console": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T05:48:59Z"
+      "pushed_at": "2026-11-30T05:51:22Z"
     },
     "kubeup/archon": {
       "status": "inactive",
@@ -2471,7 +2471,7 @@
     "kubevirt/kubevirt": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:43:49Z"
+      "pushed_at": "2026-11-30T05:47:36Z"
     },
     "kubevirtbmc/kubevirtbmc": {
       "status": "active",
@@ -2506,12 +2506,12 @@
     "kumahq/kuma": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T10:12:02Z"
+      "pushed_at": "2026-11-30T04:00:31Z"
     },
     "kyverno/kyverno": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:24:35Z"
+      "pushed_at": "2026-11-30T07:40:34Z"
     },
     "labring/laf": {
       "status": "active",
@@ -2531,7 +2531,7 @@
     "laszlocph/woodpecker": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:49:48Z"
+      "pushed_at": "2026-11-30T02:18:26Z"
     },
     "layer5io/istio-service-mesh-workshop": {
       "status": "active",
@@ -2551,7 +2551,7 @@
     "libredb/libredb-studio": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:40:01Z"
+      "pushed_at": "2026-11-30T07:56:16Z"
     },
     "linkerd/linkerd": {
       "status": "inactive",
@@ -2561,7 +2561,7 @@
     "linkerd/linkerd2": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T03:33:04Z"
+      "pushed_at": "2026-11-30T03:32:59Z"
     },
     "litmuschaos/litmus": {
       "status": "active",
@@ -2576,7 +2576,7 @@
     "longhorn/longhorn": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T10:18:18Z"
+      "pushed_at": "2026-11-29T01:12:39Z"
     },
     "loxilb-io/loxilb": {
       "status": "active",
@@ -2641,7 +2641,7 @@
     "meshery/meshery": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:59:09Z"
+      "pushed_at": "2026-11-30T06:36:15Z"
     },
     "mesosphere/marathon": {
       "status": "archived",
@@ -2651,7 +2651,7 @@
     "metaflowys/metaflow": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:55:00Z"
+      "pushed_at": "2026-11-27T10:19:58Z"
     },
     "metallb/metallb": {
       "status": "active",
@@ -2661,7 +2661,7 @@
     "metersphere/metersphere": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-09T02:19:38Z"
+      "pushed_at": "2026-11-30T06:27:40Z"
     },
     "metrue/fx": {
       "status": "inactive",
@@ -2686,7 +2686,7 @@
     "microsoft/dev-proxy": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:07:30Z"
+      "pushed_at": "2026-11-30T07:24:34Z"
     },
     "microsoft/mindaro": {
       "status": "archived",
@@ -2696,7 +2696,7 @@
     "microsoft/reverse-proxy": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T09:46:30Z"
+      "pushed_at": "2026-11-30T05:06:07Z"
     },
     "middleware-labs/mw-agent": {
       "status": "active",
@@ -2706,7 +2706,7 @@
     "milvus-io/milvus": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:42:15Z"
+      "pushed_at": "2026-11-30T07:44:18Z"
     },
     "minio/minio": {
       "status": "archived",
@@ -2726,12 +2726,12 @@
     "moby/moby": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T12:29:53Z"
+      "pushed_at": "2026-11-28T00:31:30Z"
     },
     "mongodb/mongo": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:39:37Z"
+      "pushed_at": "2026-11-29T23:34:13Z"
     },
     "monitoringartist/kubernetes-zabbix": {
       "status": "inactive",
@@ -2746,7 +2746,7 @@
     "mosn/layotto": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-21T08:32:17Z"
+      "pushed_at": "2026-11-29T09:02:45Z"
     },
     "mosn/mosn": {
       "status": "active",
@@ -2771,7 +2771,7 @@
     "mulgadc/spinifex": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:47:33Z"
+      "pushed_at": "2026-11-30T05:56:08Z"
     },
     "narendranathreddythota/podtnl": {
       "status": "inactive",
@@ -2781,22 +2781,22 @@
     "nats-io/nats-server": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:59:12Z"
+      "pushed_at": "2026-11-27T15:53:57Z"
     },
     "naver/pinpoint": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:39:09Z"
+      "pushed_at": "2026-11-30T07:31:37Z"
     },
     "neuvector/neuvector": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:57:40Z"
+      "pushed_at": "2026-11-29T12:14:57Z"
     },
     "nginx/nginx": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T18:50:45Z"
+      "pushed_at": "2026-11-27T15:22:15Z"
     },
     "nginx/unit": {
       "status": "archived",
@@ -2806,7 +2806,7 @@
     "nginxinc/kubernetes-ingress": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:59:06Z"
+      "pushed_at": "2026-11-30T00:48:39Z"
     },
     "nginxinc/nginmesh": {
       "status": "archived",
@@ -2816,7 +2816,7 @@
     "nginxinc/nginx-gateway-fabric": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:51:04Z"
+      "pushed_at": "2026-11-30T05:08:34Z"
     },
     "nicolaka/netshoot": {
       "status": "active",
@@ -2836,12 +2836,12 @@
     "nocodb/nocodb": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:24:45Z"
+      "pushed_at": "2026-11-30T07:49:00Z"
     },
     "nolar/kopf": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T08:50:24Z"
+      "pushed_at": "2026-11-29T15:54:35Z"
     },
     "nsqio/nsq": {
       "status": "active",
@@ -2851,7 +2851,7 @@
     "nuclio/nuclio": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:50:46Z"
+      "pushed_at": "2026-11-30T07:21:14Z"
     },
     "nudgebee/application-profiler": {
       "status": "active",
@@ -2861,7 +2861,7 @@
     "oam-dev/kubevela": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:53:02Z"
+      "pushed_at": "2026-11-30T04:39:37Z"
     },
     "oam-dev/spec": {
       "status": "active",
@@ -2871,12 +2871,12 @@
     "oceanbase/oceanbase": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-21T01:01:05Z"
+      "pushed_at": "2026-11-27T01:01:07Z"
     },
     "okteto/okteto": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:59:31Z"
+      "pushed_at": "2026-11-30T04:11:36Z"
     },
     "oleiade/trousseau": {
       "status": "active",
@@ -2891,12 +2891,12 @@
     "open-cluster-management-io/OCM": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:40:40Z"
+      "pushed_at": "2026-11-27T15:29:36Z"
     },
     "open-feature/spec": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:07:08Z"
+      "pushed_at": "2026-11-29T23:06:59Z"
     },
     "open-policy-agent/gatekeeper": {
       "status": "active",
@@ -2906,17 +2906,17 @@
     "open-policy-agent/opa": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:37:55Z"
+      "pushed_at": "2026-11-28T03:41:53Z"
     },
     "open-telemetry/opentelemetry-collector": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:44:54Z"
+      "pushed_at": "2026-11-30T06:08:35Z"
     },
     "open-telemetry/opentelemetry-specification": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T17:34:12Z"
+      "pushed_at": "2026-11-30T03:53:21Z"
     },
     "open-ug/conveyor": {
       "status": "active",
@@ -2926,7 +2926,7 @@
     "openchoreo/openchoreo": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:50:30Z"
+      "pushed_at": "2026-11-30T05:44:12Z"
     },
     "opencost/opencost": {
       "status": "active",
@@ -2941,7 +2941,7 @@
     "openebs/openebs": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T10:00:57Z"
+      "pushed_at": "2026-11-30T00:41:39Z"
     },
     "openfaas/faas": {
       "status": "active",
@@ -2956,7 +2956,7 @@
     "openkruise/kruise": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-19T10:01:48Z"
+      "pushed_at": "2026-11-30T01:12:07Z"
     },
     "openserbia/watchtower": {
       "status": "active",
@@ -2986,22 +2986,22 @@
     "openshift/origin": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T06:51:08Z"
+      "pushed_at": "2026-11-28T03:41:18Z"
     },
     "openshift/source-to-image": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T01:00:06Z"
+      "pushed_at": "2026-11-28T01:14:30Z"
     },
     "opentofu/opentofu": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:51:40Z"
+      "pushed_at": "2026-11-27T15:31:28Z"
     },
     "openyurtio/openyurt": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T11:29:36Z"
+      "pushed_at": "2026-11-30T07:31:40Z"
     },
     "openzipkin/zipkin": {
       "status": "active",
@@ -3041,7 +3041,7 @@
     "oras-project/oras": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T02:53:36Z"
+      "pushed_at": "2026-11-29T19:05:46Z"
     },
     "orlabs/orange": {
       "status": "inactive",
@@ -3056,7 +3056,7 @@
     "ovh/cds": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:06:00Z"
+      "pushed_at": "2026-11-27T14:43:13Z"
     },
     "pachyderm/pachyderm": {
       "status": "active",
@@ -3066,7 +3066,7 @@
     "parca-dev/parca": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T23:43:49Z"
+      "pushed_at": "2026-11-30T02:41:13Z"
     },
     "permitio/opal": {
       "status": "active",
@@ -3076,7 +3076,7 @@
     "perses/perses": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:48:29Z"
+      "pushed_at": "2026-11-29T13:23:59Z"
     },
     "philippemerle/KubeDiagrams": {
       "status": "active",
@@ -3086,17 +3086,17 @@
     "pingcap/tidb": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:22:12Z"
+      "pushed_at": "2026-11-30T07:42:37Z"
     },
     "pingcap/tidb-operator": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T07:50:28Z"
+      "pushed_at": "2026-11-29T23:45:41Z"
     },
     "pipe-cd/pipecd": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T06:51:47Z"
+      "pushed_at": "2026-11-27T22:27:20Z"
     },
     "pivotal/kpack": {
       "status": "active",
@@ -3116,22 +3116,22 @@
     "pomerium/pomerium": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:40:08Z"
+      "pushed_at": "2026-11-28T01:46:28Z"
     },
     "portainer/portainer": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T13:01:21Z"
+      "pushed_at": "2026-11-27T13:01:13Z"
     },
     "poseidon/matchbox": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-21T07:20:43Z"
+      "pushed_at": "2026-11-27T05:20:20Z"
     },
     "postfinance/kubenurse": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T05:23:43Z"
+      "pushed_at": "2026-11-28T06:08:36Z"
     },
     "powerfulseal/powerfulseal": {
       "status": "inactive",
@@ -3146,7 +3146,7 @@
     "probityai/agent-evidence-vectors": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:29:57Z"
+      "pushed_at": "2026-11-30T07:12:36Z"
     },
     "project-akri/akri": {
       "status": "active",
@@ -3156,12 +3156,12 @@
     "project-zot/zot": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:40:35Z"
+      "pushed_at": "2026-11-29T22:02:01Z"
     },
     "projectcontour/contour": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T18:41:39Z"
+      "pushed_at": "2026-11-29T20:52:49Z"
     },
     "projectcontour/gimbal": {
       "status": "archived",
@@ -3176,22 +3176,22 @@
     "prometheus/prometheus": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:37:22Z"
+      "pushed_at": "2026-11-30T06:22:08Z"
     },
     "pulumi/kubespy": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:01:23Z"
+      "pushed_at": "2026-11-27T20:13:06Z"
     },
     "pulumi/pulumi": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:58:27Z"
+      "pushed_at": "2026-11-30T07:32:20Z"
     },
     "pytorch/pytorch": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:38:48Z"
+      "pushed_at": "2026-11-30T07:53:18Z"
     },
     "quay/clair": {
       "status": "active",
@@ -3201,7 +3201,7 @@
     "quickwit-oss/quickwit": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:26:40Z"
+      "pushed_at": "2026-11-27T18:02:40Z"
     },
     "r0lfi/layersmith": {
       "status": "active",
@@ -3211,7 +3211,7 @@
     "radius-project/radius": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T07:51:33Z"
+      "pushed_at": "2026-11-30T06:10:33Z"
     },
     "rancher/convoy": {
       "status": "archived",
@@ -3221,12 +3221,12 @@
     "rancher/fleet": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:09:24Z"
+      "pushed_at": "2026-11-30T07:00:21Z"
     },
     "rancher/rancher": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:01:40Z"
+      "pushed_at": "2026-11-30T07:06:27Z"
     },
     "reactive-tech/kubegres": {
       "status": "active",
@@ -3256,12 +3256,12 @@
     "redis/redis": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:26:13Z"
+      "pushed_at": "2026-11-30T07:05:38Z"
     },
     "reliant-labs/forge": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:59:45Z"
+      "pushed_at": "2026-11-30T07:58:47Z"
     },
     "rethinkdb/rethinkdb": {
       "status": "active",
@@ -3271,7 +3271,7 @@
     "ricoberger/vault-secrets-operator": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-14T03:47:37Z"
+      "pushed_at": "2026-11-29T08:16:46Z"
     },
     "rkt/rkt": {
       "status": "archived",
@@ -3291,17 +3291,17 @@
     "robusta-dev/robusta": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:54:35Z"
+      "pushed_at": "2026-11-29T16:25:33Z"
     },
     "rond-authz/rond": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-02-11T06:03:32Z"
+      "pushed_at": "2026-11-26T18:37:38Z"
     },
     "rook/rook": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T18:34:46Z"
+      "pushed_at": "2026-11-27T12:46:06Z"
     },
     "rootless-containers/usernetes": {
       "status": "active",
@@ -3311,11 +3311,11 @@
     "rootsongjc/awesome-cloud-native": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:56:48Z"
+      "pushed_at": "2026-11-29T07:37:07Z"
     },
     "rootsongjc/cloud-native-sandbox": {
-      "status": "inactive",
-      "archived": false,
+      "status": "archived",
+      "archived": true,
       "pushed_at": "2021-04-13T02:15:59Z"
     },
     "rootsongjc/kubernetes-handbook": {
@@ -3324,8 +3324,8 @@
       "pushed_at": "2026-11-10T13:27:58Z"
     },
     "rootsongjc/kubernetes-vagrant-centos-cluster": {
-      "status": "inactive",
-      "archived": false,
+      "status": "archived",
+      "archived": true,
       "pushed_at": "2022-08-17T00:53:23Z"
     },
     "royalpinto007/ax-lint": {
@@ -3346,12 +3346,12 @@
     "sbstp/kubie": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-10-24T16:53:16Z"
+      "pushed_at": "2026-11-28T16:53:13Z"
     },
     "scality/Zenko": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:33:23Z"
+      "pushed_at": "2026-11-29T18:18:33Z"
     },
     "score-spec/spec": {
       "status": "active",
@@ -3366,7 +3366,7 @@
     "screwdriver-cd/screwdriver": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-21T01:23:58Z"
+      "pushed_at": "2026-11-27T02:36:39Z"
     },
     "searchlight/searchlight": {
       "status": "inactive",
@@ -3386,7 +3386,7 @@
     "serverless/serverless": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:48:46Z"
+      "pushed_at": "2026-11-27T16:56:16Z"
     },
     "shopify/toxiproxy": {
       "status": "active",
@@ -3416,7 +3416,7 @@
     "skyhook-io/radar": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:39:10Z"
+      "pushed_at": "2026-11-30T01:23:47Z"
     },
     "skynetservices/skydns1": {
       "status": "inactive",
@@ -3491,7 +3491,7 @@
     "somaz94/k8s-namespace-sync": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T01:16:39Z"
+      "pushed_at": "2026-11-30T01:16:52Z"
     },
     "someengineering/resoto": {
       "status": "active",
@@ -3516,7 +3516,7 @@
     "spidernet-io/spiderpool": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T05:56:23Z"
+      "pushed_at": "2026-11-30T06:20:17Z"
     },
     "spiffe/spiffe": {
       "status": "active",
@@ -3531,7 +3531,7 @@
     "spinnaker/spinnaker": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:22:39Z"
+      "pushed_at": "2026-11-28T16:17:28Z"
     },
     "splunk/qbec": {
       "status": "active",
@@ -3551,12 +3551,12 @@
     "stacklok/brood-box": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T20:24:23Z"
+      "pushed_at": "2026-11-28T13:10:55Z"
     },
     "stacklok/go-microvm": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-20T14:55:25Z"
+      "pushed_at": "2026-11-28T17:14:00Z"
     },
     "stackrox/kube-linter": {
       "status": "active",
@@ -3591,7 +3591,7 @@
     "stern/stern": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-16T22:29:12Z"
+      "pushed_at": "2026-11-29T08:46:07Z"
     },
     "storax/kubedoom": {
       "status": "inactive",
@@ -3601,17 +3601,17 @@
     "storj/drpc": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-17T13:39:06Z"
+      "pushed_at": "2026-11-29T18:57:39Z"
     },
     "strimzi/strimzi-kafka-operator": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T12:34:02Z"
+      "pushed_at": "2026-11-29T22:47:26Z"
     },
     "submariner-io/submariner": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:55:22Z"
+      "pushed_at": "2026-11-28T00:32:20Z"
     },
     "superedge/superedge": {
       "status": "inactive",
@@ -3621,27 +3621,27 @@
     "supertokens/supertokens-core": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:19:08Z"
+      "pushed_at": "2026-11-27T14:32:37Z"
     },
     "sustainable-computing-io/kepler": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T10:13:41Z"
+      "pushed_at": "2026-11-27T19:08:09Z"
     },
     "swagger-api/swagger-ui": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T12:07:31Z"
+      "pushed_at": "2026-11-28T23:02:13Z"
     },
     "talos-systems/talos": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T13:52:28Z"
+      "pushed_at": "2026-11-27T17:57:25Z"
     },
     "tanrikuluozlem/burn": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:55:14Z"
+      "pushed_at": "2026-11-29T22:19:44Z"
     },
     "taubyte/tau": {
       "status": "active",
@@ -3656,7 +3656,7 @@
     "tektoncd/pipeline": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:33:04Z"
+      "pushed_at": "2026-11-26T18:26:01Z"
     },
     "telepresenceio/telepresence": {
       "status": "active",
@@ -3666,7 +3666,7 @@
     "tensorflow/tensorflow": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:30:56Z"
+      "pushed_at": "2026-11-30T07:47:37Z"
     },
     "tetratelabs/func-e": {
       "status": "active",
@@ -3701,7 +3701,7 @@
     "tilt-dev/tilt": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-24T18:14:12Z"
+      "pushed_at": "2026-11-30T04:08:26Z"
     },
     "timescale/promscale": {
       "status": "archived",
@@ -3711,7 +3711,7 @@
     "timescale/timescaledb": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:43:22Z"
+      "pushed_at": "2026-11-29T18:38:25Z"
     },
     "timescale/tobs": {
       "status": "archived",
@@ -3736,7 +3736,7 @@
     "tofuutils/tenv": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-20T09:03:57Z"
+      "pushed_at": "2026-11-28T15:16:25Z"
     },
     "tohjustin/kube-lineage": {
       "status": "inactive",
@@ -3781,12 +3781,12 @@
     "ubuntu/microk8s": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T13:26:10Z"
+      "pushed_at": "2026-11-28T10:07:32Z"
     },
     "unxsist/jet-pilot": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-07T09:21:00Z"
+      "pushed_at": "2026-11-26T20:45:33Z"
     },
     "us/mocker": {
       "status": "active",
@@ -3801,7 +3801,7 @@
     "vectordotdev/vector": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T15:56:05Z"
+      "pushed_at": "2026-11-29T04:34:59Z"
     },
     "vesoft-inc/nebula": {
       "status": "active",
@@ -3816,7 +3816,7 @@
     "vitessio/vitess": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T11:38:12Z"
+      "pushed_at": "2026-11-28T01:02:24Z"
     },
     "viveksinghggits/kuui": {
       "status": "inactive",
@@ -3831,12 +3831,12 @@
     "vmware-tanzu/sonobuoy": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-06T06:06:31Z"
+      "pushed_at": "2026-11-27T06:15:45Z"
     },
     "vmware-tanzu/velero": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:03:37Z"
+      "pushed_at": "2026-11-30T05:51:26Z"
     },
     "vmware/dispatch": {
       "status": "archived",
@@ -3866,7 +3866,7 @@
     "wasmCloud/wasmCloud": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T19:13:23Z"
+      "pushed_at": "2026-11-27T23:21:22Z"
     },
     "weaveworks/eksctl": {
       "status": "active",
@@ -3901,7 +3901,7 @@
     "werf/werf": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T14:09:00Z"
+      "pushed_at": "2026-11-30T07:37:56Z"
     },
     "wes/jokku": {
       "status": "active",
@@ -3911,7 +3911,7 @@
     "windevase/nubis": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-23T05:13:43Z"
+      "pushed_at": "2026-11-28T18:11:08Z"
     },
     "winglang/wing": {
       "status": "active",
@@ -3951,7 +3951,7 @@
     "yunionio/cloudpods": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T15:14:54Z"
+      "pushed_at": "2026-11-30T03:50:30Z"
     },
     "yurirocha15/topic": {
       "status": "active",
@@ -3966,17 +3966,17 @@
     "zalando-incubator/cluster-lifecycle-manager": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T14:33:19Z"
+      "pushed_at": "2026-11-27T21:58:19Z"
     },
     "zalando-incubator/kubernetes-on-aws": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-26T09:03:19Z"
+      "pushed_at": "2026-11-27T22:44:15Z"
     },
     "zalando/skipper": {
       "status": "active",
       "archived": false,
-      "pushed_at": "2026-11-25T21:52:41Z"
+      "pushed_at": "2026-11-30T00:36:30Z"
     },
     "zuBux/drydock": {
       "status": "inactive",
