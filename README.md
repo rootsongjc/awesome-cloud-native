@@ -328,6 +328,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 
 - [akmatori](https://github.com/akmatori/akmatori) - Self-hosted AIOps platform that investigates Alertmanager, PagerDuty, Grafana, Datadog and Zabbix alerts with LLM agents through Kubernetes, SSH and monitoring tools, and puts risky remediation actions behind human approval.
 - [application-profiler](https://github.com/nudgebee/application-profiler) - On-demand profiling agent for Kubernetes workloads that captures flamegraphs, JFR recordings, heap dumps, thread dumps, and pprof without restarting or modifying target pods.
+- [artifacthub-helm-k8s-packages-mcp](https://github.com/theluckystrike/artifacthub-helm-k8s-packages-mcp) - Zero-key MCP server for searching Artifact Hub Helm charts, Kubernetes operators, and package versions.
 - [crashcart](https://github.com/oracle/crashcart) - CrashCart: sideload binaries into a running container.
 - [cri-tools](https://github.com/kubernetes-sigs/cri-tools) - CLI and validation tools for Kubelet Container Runtime Interface (CRI).
 - [groot](https://github.com/hrodrig/groot) - Read-only Kubernetes diagnostics CLI that collects pod logs, events, and API context into one .tar.gz archive for incident response and RCA.
