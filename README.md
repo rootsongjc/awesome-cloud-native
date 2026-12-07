@@ -72,6 +72,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [sqlflow](https://github.com/sql-machine-learning/sqlflow) - Brings SQL and AI together.
 - [v6d](https://github.com/alibaba/v6d) - vineyard (v6d), an in-memory immutable data manager.
 - [wallaroo](https://github.com/WallarooLabs/wallaroo) - Ultrafast and elastic data processing.
+- [ezragodev/modevc-radar-mcp](https://github.com/ezragodev/modevc-radar-mcp) - MIT-licensed MCP server providing structured VC directory lookups, SEC Form D/ADV queries, and LLM token cost calculators (`https://modevc.com/api/mcp`).
 
 [↑ Back to top](#table-of-contents)
 
