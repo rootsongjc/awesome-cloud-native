@@ -386,7 +386,6 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [karpenter](https://github.com/aws/karpenter) - Kubernetes Node Autoscaling: built for flexibility, performance, and scalability.
 - [kube-downscaler](https://github.com/hjacobs/kube-downscaler) - Scale down Kubernetes deployments after work hours. GoKubeDownscaler is the actively maintained modern successor to this project.
 - [lotus](https://github.com/uselotus/lotus) - Open Source Pricing & Packaging Infrastructure for SaaS.
-- [mnemo-jvm-warden](https://github.com/baokhang83/mnemo-jvm-warden) - Kubernetes controller and sidecar that resize JVM pod memory on a schedule with in-place resize, releasing heap before shrinking the pod.
 - [opencost](https://github.com/opencost/opencost) - Kubernetes cost monitoring powered by open allocation models.
 - [resoto](https://github.com/someengineering/resoto) - Resoto creates an inventory of your cloud, provides deep visibility, and reacts to changes in your infrastructure.
 
@@ -471,7 +470,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [juicefs](https://github.com/juicedata/juicefs) - A distributed POSIX file system built on top of Redis and S3.
 - [k8ssandra](https://github.com/k8ssandra/k8ssandra) - K8ssandra is a collection of Helm charts for running Apache Cassandra on Kubernetes in production.
 - [kubefs](https://github.com/configurator/kubefs) - Mount kubernetes metadata storage as a filesystem.
-- [leofs](https://leo-project.net/leofs/) - The LeoFS Storage System.
+- [leofs](https://github.com/leo-project/leofs) - The LeoFS Storage System.
 - [longhorn](https://github.com/longhorn/longhorn) - We put storage on cows and move them around from rancher.
 - [minio](https://github.com/minio/minio) - Minio is an open source object storage server compatible with Amazon S3 APIs.
 - [openebs](https://github.com/openebs/openebs) - OpenEBS is containerized block storage written in Go for cloud native and other environments w/ per container (or pod) QoS SLAs, tiering and replica policies across AZs and environments, and predictable and scalable performance.
