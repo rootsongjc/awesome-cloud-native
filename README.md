@@ -408,8 +408,8 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 
 - [aglio](https://github.com/danielgtaylor/aglio) - An API Blueprint renderer with theme support that outputs static HTML.
 - [drakov](https://github.com/Aconex/drakov) - Mock Server that implements the API Blueprint specification.
-- [swagger](https://github.com/swagger-api/swagger-ui) - Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API.
 - [oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) - Remote Streamable HTTP MCP server (`/mcp`) and x402 v2 (Base USDC) API verification suite (`https://x402.fored.id`) for JSON Schema auditing, webhook security, x402 compliance probing, DNS/TLS, SEO, and GitHub supply-chain health.
+- [swagger](https://github.com/swagger-api/swagger-ui) - Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API.
 
 [↑ Back to top](#table-of-contents)
 
