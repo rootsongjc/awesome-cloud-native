@@ -805,6 +805,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [lake](https://github.com/merico-dev/lake) - Data lake for dev.
 - [metaflow](https://github.com/metaflowys/metaflow) - MetaFlow is an automated observability platform for cloud-native developers.
 - [middleware](https://github.com/middleware-labs/mw-agent) - Full-stack observability platform with SRE agent.
+- [monoscope](https://github.com/monoscope-tech/monoscope) - OpenTelemetry-native logs, traces and metrics platform that stores telemetry, including API request and response payloads, in S3-compatible object storage as Delta Lake/Parquet.
 - [monosi](https://github.com/monosidev/monosi) - Open source data observability platform.
 - [naftis](https://github.com/XiaoMi/naftis) - An excellent dashboard for Istio built with love.
 - [nexclipper](https://github.com/NexClipper/NexClipper) - An open source software for monitoring Kubernetes and containers.
@@ -823,7 +824,6 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [sofa-lookout](https://github.com/sofastack/sofa-lookout) - Lookout can help you to measure and monitor the status of the target system with its multi-dimensional metrics.
 - [solidping](https://github.com/fclairamb/solidping) - Uptime and synthetic monitoring with status pages, in-cluster private agents and a Helm chart.
 - [starship](https://github.com/tricorder-observability/Starship) - Next-generation Observability platform built with eBPF+WASM.
-- [monoscope](https://github.com/monoscope-tech/monoscope) - OpenTelemetry-native logs, traces and metrics platform that stores telemetry, including API request and response payloads, in S3-compatible object storage as Delta Lake/Parquet.
 - [statsd](https://github.com/statsd/statsd) - Daemon for easy but powerful stats aggregation.
 - [tetragon](https://github.com/cilium/tetragon) - eBPF-based Security Observability and Runtime Enforcement.
 - [tobs](https://github.com/timescale/tobs) - tobs - The Observability Stack for Kubernetes. Easy install of a full observability stack into a k8s cluster with a CLI tool or Helm charts.
