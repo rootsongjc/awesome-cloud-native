@@ -476,6 +476,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [openebs](https://github.com/openebs/openebs) - OpenEBS is containerized block storage written in Go for cloud native and other environments w/ per container (or pod) QoS SLAs, tiering and replica policies across AZs and environments, and predictable and scalable performance.
 - [oras](https://github.com/oras-project/oras) - OCI registry client, managing content like artifacts, images, packages.
 - [rook](https://github.com/rook/rook) - File, Block, and Object Storage Services for your Cloud-Native Environment.
+- [s3-orchestrator](https://github.com/afreidah/s3-orchestrator) - Storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.
 - [torus](https://github.com/coreos/torus) - Torus Distributed Storage.
 - [vitess](https://github.com/vitessio/vitess) - Vitess is a database clustering system for horizontal scaling of MySQL.
 - [zenko](https://github.com/scality/Zenko) - Because everyone should be in control of their data.
