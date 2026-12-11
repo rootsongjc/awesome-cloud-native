@@ -804,6 +804,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [lake](https://github.com/merico-dev/lake) - Data lake for dev.
 - [metaflow](https://github.com/metaflowys/metaflow) - MetaFlow is an automated observability platform for cloud-native developers.
 - [middleware](https://github.com/middleware-labs/mw-agent) - Full-stack observability platform with SRE agent.
+- [monoscope](https://github.com/monoscope-tech/monoscope) - OpenTelemetry-native logs, traces and metrics platform that stores telemetry, including API request and response payloads, in S3-compatible object storage as Delta Lake/Parquet.
 - [monosi](https://github.com/monosidev/monosi) - Open source data observability platform.
 - [naftis](https://github.com/XiaoMi/naftis) - An excellent dashboard for Istio built with love.
 - [nexclipper](https://github.com/NexClipper/NexClipper) - An open source software for monitoring Kubernetes and containers.
