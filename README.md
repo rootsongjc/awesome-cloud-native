@@ -358,6 +358,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 
 ## Testing & Conformance
 
+- [cloudemu](https://github.com/stackshy/cloudemu) - Local emulator for AWS, Azure, GCP, OCI and Kubernetes APIs that runs as a Docker image, binary or Go library for development and testing.
 - [jumpstarter](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework with Kubernetes-native device management and CI/CD integration.
 - [keploy](https://github.com/keploy/keploy) - Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.
 - [kwok](https://github.com/kubernetes-sigs/kwok) - Kubernetes WithOut Kubelet - Simulates thousands of Nodes and Clusters.
