@@ -66,6 +66,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 ## Data Processing & Analytics
 
 - [fast-data-dev](https://github.com/lensesio/fast-data-dev) - Kafka Docker for development. Kafka, Zookeeper, Schema Registry, Kafka-Connect, Landoop Tools, 20+ connectors.
+- [filament](https://github.com/galaxy-io/filament) - Open-source data replication engine written in Go that deploys on Kubernetes with Helm and moves data between databases, APIs, queues and warehouses using full, incremental or CDC replication.
 - [pachyderm](https://github.com/pachyderm/pachyderm) - Reproducible Data Science at Scale!
 - [spark](https://github.com/apache-spark-on-k8s/spark) - Apache Spark enhanced with native Kubernetes scheduler back-end.
 - [spark-on-kubernetes-helm](https://github.com/jahstreet/spark-on-kubernetes-helm) - Spark on Kubernetes infrastructure Helm charts repo.
