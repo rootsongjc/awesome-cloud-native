@@ -220,6 +220,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [docker-pushrm](https://github.com/christian-korneck/docker-pushrm) - A Docker CLI plugin that that lets you push the README.md file from the current directory to Docker Hub. Also supports Quay and Harbor.
 - [docker-wine](https://github.com/scottyhardy/docker-wine) - Docker image that includes Wine and Winetricks for running Windows applications on Linux and macOS.
 - [dockerized](https://github.com/datastack-net/dockerized) - Run popular commandline tools within docker.
+- [drydock](https://github.com/CodesWhat/drydock) - Watch running containers for image updates and apply them through policies and approvals.
 - [kpack](https://github.com/pivotal/kpack) - Kubernetes Native Container Build Service.
 - [kuberlr](https://github.com/flavio/kuberlr) - A tool that simplifies the management of multiple versions of kubectl.
 - [layersmith](https://github.com/r0lfi/layersmith) - Build OCI images with Docker or Podman through a self-hosted web UI, TUI, or CLI, with editable Containerfiles and air-gap bundles.
