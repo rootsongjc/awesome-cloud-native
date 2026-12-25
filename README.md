@@ -498,6 +498,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [kafka](https://github.com/apache/kafka) - A distributed streaming platform.
 - [kubemq](https://github.com/kubemq-io/kubemq) - KubeMQ is Enterprise-grade message broker native for Docker and Kubernetes.
 - [nsq](https://github.com/nsqio/nsq) - A realtime distributed messaging platform.
+- [outpost](https://github.com/hookdeck/outpost) - Open-source outbound webhooks and event destinations infrastructure for delivering events from cloud-native services to user-defined destinations.
 - [pulsar](https://github.com/apache/pulsar) - A distributed messaging and streaming platform.
 - [rabbitmq](https://github.com/rabbitmq) - RabbitMQ is the most widely deployed open source message broker.
 - [rocketmq](https://github.com/apache/rocketmq) - Apache RocketMQ is a distributed messaging and streaming platform with low latency, high performance and reliability, trillion-level capacity and flexible scalability.
