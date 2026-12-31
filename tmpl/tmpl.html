@@ -41,7 +41,14 @@
 
 		function updateAnalytics() {
 			window['ga-disable-' + measurementId] = !optIn.checked;
-			if (!optIn.checked || tagLoaded) {
+			if (!optIn.checked) {
+				if (tagLoaded) {
+					document.cookie = 'acn_ga=; Max-Age=0; Path=/; Secure';
+					document.cookie = 'acn_ga_' + measurementId.slice(2) + '=; Max-Age=0; Path=/; Secure';
+				}
+				return;
+			}
+			if (tagLoaded) {
 				return;
 			}
 
@@ -78,10 +85,13 @@
 				// The choice still applies to the current page.
 			}
 			updateAnalytics();
-			if (!optIn.checked) {
-				document.cookie = 'acn_ga=; Max-Age=0; Path=/; Secure';
-				document.cookie = 'acn_ga_' + measurementId.slice(2) + '=; Max-Age=0; Path=/; Secure';
+		});
+		window.addEventListener('storage', function (event) {
+			if (event.storageArea !== localStorage || (event.key !== storageKey && event.key !== null)) {
+				return;
 			}
+			optIn.checked = event.newValue === 'yes';
+			updateAnalytics();
 		});
 		document.getElementById('analytics-privacy').hidden = false;
 		updateAnalytics();
