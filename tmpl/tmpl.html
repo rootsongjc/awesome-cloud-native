@@ -16,17 +16,6 @@
 	<link rel="stylesheet" type="text/css" href="./assets/normalize.css">
 	<link rel="stylesheet" type="text/css" href="./assets/awesome-go.css">
 	<script defer src="https://cloud.umami.is/script.js" data-website-id="4be5e400-07e6-44aa-8e23-ac95dc6925aa"></script>
-</head>
-<body>
-	<button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">🌙 Dark mode</button>
-	<button id="back-to-top" type="button" aria-label="Back to top">↑ Top</button>
-	<div id="content">
-		{{.Body}}
-	</div>
-	<footer id="analytics-privacy" hidden>
-		<p>This site uses Umami for traffic statistics. If you enable Google Analytics, Google uses cookies to measure visits and activity on this site. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a>.</p>
-		<label><input id="ga-opt-in" type="checkbox" autocomplete="off"> Enable Google Analytics</label>
-	</footer>
 	<script>
 	(function () {
 		if (window.location.origin !== 'https://awesome.jimmysong.io' ||
@@ -35,68 +24,34 @@
 		}
 
 		var measurementId = 'G-SQVKZPEEGV';
-		var storageKey = 'acn-ga-opt-in';
-		var optIn = document.getElementById('ga-opt-in');
-		var tagLoaded = false;
-
-		function updateAnalytics() {
-			window['ga-disable-' + measurementId] = !optIn.checked;
-			if (!optIn.checked) {
-				if (tagLoaded) {
-					document.cookie = 'acn_ga=; Max-Age=0; Path=/; Secure';
-					document.cookie = 'acn_ga_' + measurementId.slice(2) + '=; Max-Age=0; Path=/; Secure';
-				}
-				return;
-			}
-			if (tagLoaded) {
-				return;
-			}
-
-			tagLoaded = true;
-			window.dataLayer = window.dataLayer || [];
-			function gtag() { window.dataLayer.push(arguments); }
-			gtag('consent', 'default', {
-				analytics_storage: 'granted',
-				ad_storage: 'denied',
-				ad_user_data: 'denied',
-				ad_personalization: 'denied'
-			});
-			gtag('js', new Date());
-			gtag('config', measurementId, {
-				cookie_domain: 'none',
-				cookie_prefix: 'acn'
-			});
-
-			var tag = document.createElement('script');
-			tag.async = true;
-			tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
-			document.head.appendChild(tag);
+		if (window['ga-disable-' + measurementId] ||
+			window.navigator.globalPrivacyControl || window.navigator.doNotTrack === '1') {
+			return;
 		}
 
-		try {
-			optIn.checked = localStorage.getItem(storageKey) === 'yes';
-		} catch (err) {
-			optIn.checked = false;
-		}
-		optIn.addEventListener('change', function () {
-			try {
-				localStorage.setItem(storageKey, optIn.checked ? 'yes' : 'no');
-			} catch (err) {
-				// The choice still applies to the current page.
-			}
-			updateAnalytics();
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { window.dataLayer.push(arguments); }
+		gtag('js', new Date());
+		gtag('config', measurementId, {
+			allow_google_signals: false,
+			allow_ad_personalization_signals: false,
+			cookie_domain: 'none',
+			cookie_prefix: 'acn'
 		});
-		window.addEventListener('storage', function (event) {
-			if (event.storageArea !== localStorage || (event.key !== storageKey && event.key !== null)) {
-				return;
-			}
-			optIn.checked = event.newValue === 'yes';
-			updateAnalytics();
-		});
-		document.getElementById('analytics-privacy').hidden = false;
-		updateAnalytics();
+
+		var tag = document.createElement('script');
+		tag.async = true;
+		tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+		document.head.appendChild(tag);
 	})();
 	</script>
+</head>
+<body>
+	<button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">🌙 Dark mode</button>
+	<button id="back-to-top" type="button" aria-label="Back to top">↑ Top</button>
+	<div id="content">
+		{{.Body}}
+	</div>
 
 	<script src="./assets/jquery-custom.min.js"></script>
 	<script src="./assets/marked.js"></script>
