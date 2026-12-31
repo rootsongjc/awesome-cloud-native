@@ -15,7 +15,35 @@
 	<link rel="stylesheet" type="text/css" href="./assets/theme.css">
 	<link rel="stylesheet" type="text/css" href="./assets/normalize.css">
 	<link rel="stylesheet" type="text/css" href="./assets/awesome-go.css">
-	<script defer src="https://cloud.umami.is/script.js" data-website-id="4be5e400-07e6-44aa-8e23-ac95dc6925aa"></script>
+	<script>
+	(function () {
+		if (window.location.origin !== 'https://awesome.jimmysong.io' ||
+			(window.location.pathname !== '/' && window.location.pathname !== '/index.html')) {
+			return;
+		}
+
+		var measurementId = 'G-SQVKZPEEGV';
+		if (window['ga-disable-' + measurementId] ||
+			window.navigator.globalPrivacyControl || window.navigator.doNotTrack === '1') {
+			return;
+		}
+
+		window.dataLayer = window.dataLayer || [];
+		function gtag() { window.dataLayer.push(arguments); }
+		gtag('js', new Date());
+		gtag('config', measurementId, {
+			allow_google_signals: false,
+			allow_ad_personalization_signals: false,
+			cookie_domain: 'none',
+			cookie_prefix: 'acn'
+		});
+
+		var tag = document.createElement('script');
+		tag.async = true;
+		tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+		document.head.appendChild(tag);
+	})();
+	</script>
 </head>
 <body>
 	<button id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">🌙 Dark mode</button>
