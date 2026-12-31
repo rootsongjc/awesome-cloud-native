@@ -42,6 +42,27 @@
 		tag.async = true;
 		tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
 		document.head.appendChild(tag);
+
+		document.addEventListener('DOMContentLoaded', function () {
+			try {
+				if (window.localStorage.getItem('a7s_ignore') === 'true') {
+					return;
+				}
+			} catch (err) {
+				// Skip A7s if the browser does not let us check its opt-out.
+				return;
+			}
+
+			var a7sTag = document.createElement('script');
+			a7sTag.defer = true;
+			a7sTag.setAttribute('data-site', 's_354qbdl6');
+			a7sTag.setAttribute('data-scroll-depth', '');
+			a7sTag.setAttribute('data-outbound-links', '');
+			a7sTag.setAttribute('data-url-privacy', 'standard');
+			a7sTag.referrerPolicy = 'no-referrer';
+			a7sTag.src = 'https://a7s.ai/js/a7s-privacy.js';
+			document.head.appendChild(a7sTag);
+		}, { once: true });
 	})();
 	</script>
 </head>
