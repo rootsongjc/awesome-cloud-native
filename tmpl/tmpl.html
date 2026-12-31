@@ -23,6 +23,70 @@
 	<div id="content">
 		{{.Body}}
 	</div>
+	<footer id="analytics-privacy" hidden>
+		<p>This site uses Umami for traffic statistics. If you enable Google Analytics, Google uses cookies to measure visits and activity on this site. <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a>.</p>
+		<label><input id="ga-opt-in" type="checkbox" autocomplete="off"> Enable Google Analytics</label>
+	</footer>
+	<script>
+	(function () {
+		if (window.location.origin !== 'https://awesome.jimmysong.io' ||
+			(window.location.pathname !== '/' && window.location.pathname !== '/index.html')) {
+			return;
+		}
+
+		var measurementId = 'G-SQVKZPEEGV';
+		var storageKey = 'acn-ga-opt-in';
+		var optIn = document.getElementById('ga-opt-in');
+		var tagLoaded = false;
+
+		function updateAnalytics() {
+			window['ga-disable-' + measurementId] = !optIn.checked;
+			if (!optIn.checked || tagLoaded) {
+				return;
+			}
+
+			tagLoaded = true;
+			window.dataLayer = window.dataLayer || [];
+			function gtag() { window.dataLayer.push(arguments); }
+			gtag('consent', 'default', {
+				analytics_storage: 'granted',
+				ad_storage: 'denied',
+				ad_user_data: 'denied',
+				ad_personalization: 'denied'
+			});
+			gtag('js', new Date());
+			gtag('config', measurementId, {
+				cookie_domain: 'none',
+				cookie_prefix: 'acn'
+			});
+
+			var tag = document.createElement('script');
+			tag.async = true;
+			tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+			document.head.appendChild(tag);
+		}
+
+		try {
+			optIn.checked = localStorage.getItem(storageKey) === 'yes';
+		} catch (err) {
+			optIn.checked = false;
+		}
+		optIn.addEventListener('change', function () {
+			try {
+				localStorage.setItem(storageKey, optIn.checked ? 'yes' : 'no');
+			} catch (err) {
+				// The choice still applies to the current page.
+			}
+			updateAnalytics();
+			if (!optIn.checked) {
+				document.cookie = 'acn_ga=; Max-Age=0; Path=/; Secure';
+				document.cookie = 'acn_ga_' + measurementId.slice(2) + '=; Max-Age=0; Path=/; Secure';
+			}
+		});
+		document.getElementById('analytics-privacy').hidden = false;
+		updateAnalytics();
+	})();
+	</script>
 
 	<script src="./assets/jquery-custom.min.js"></script>
 	<script src="./assets/marked.js"></script>
