@@ -60,6 +60,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [seldon-core](https://github.com/SeldonIO/seldon-core) - A framework to deploy, manage and scale your production machine learning to thousands of models.
 - [tensorflow](https://github.com/tensorflow/tensorflow) - Computation using data flow graphs for scalable machine learning.
 - [vivacious-cli](https://github.com/Viavcious-cloud/vivacious-cli) - Preflight CUDA memory validation and unified multi-cloud GPU orchestrator for cloud-native model training.
+- [agent-barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents, deployed with Helm on your own Kubernetes cluster.
 
 [↑ Back to top](#table-of-contents)
 
