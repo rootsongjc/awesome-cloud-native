@@ -93,6 +93,7 @@ Cloud Native is a behavior and design philosophy. At its essence, any behavior o
 - [kong](https://github.com/Kong/kong) - The Microservice API Gateway.
 - [litellm](https://github.com/BerriAI/litellm) - Python SDK, Proxy Server (LLM Gateway) to call 100+ LLM APIs in OpenAI format - [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, Replicate, Groq].
 - [lura](https://github.com/luraproject/lura) - Ultra performant API Gateway with middlewares. A project hosted at The Linux Foundation.
+- [manifest](https://github.com/mnfst/manifest) - Self-hosted LLM gateway shipped as a Docker image, with one OpenAI-compatible endpoint, model routing, fallbacks, request logs and spending limits per key.
 - [nginx-gateway-fabric](https://github.com/nginxinc/nginx-gateway-fabric) - NGINX Gateway Fabric provides an implementation for the Gateway API using NGINX as the data plane.
 - [ocelot](https://github.com/ThreeMammals/Ocelot) - .NET core API Gateway.
 - [orange](https://github.com/orlabs/orange) - OpenResty/Nginx Gateway for API Monitoring and Management.
